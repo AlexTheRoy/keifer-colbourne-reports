@@ -1,71 +1,71 @@
 group,dimension,value,campaign,leads,quoted,pct_of_quotes,bound,pct_of_binds,quote_rate,bind_rate
-Settings,Campaign,Auto,Auto,988,182,99.5,14,100.0,18.4,1.4
+Settings,Campaign,Auto,Auto,1025,192,99.5,14,100.0,18.7,1.4
 Settings,Campaign,Auto (Weekend),Auto,4,1,0.5,0,0.0,25.0,0.0
-Settings,Brands,The agency's brand,Auto,992,183,100.0,14,100.0,18.4,1.4
-Settings,Brands,The agency's brand,Home,800,123,100.0,5,100.0,15.4,0.6
-Settings,Marketing Group,Not assigned,Auto,363,69,37.7,7,50.0,19.0,1.9
-Settings,Marketing Group,Vertical,Auto,337,68,37.2,4,28.6,20.2,1.2
-Settings,Marketing Group,Affiliate,Auto,235,34,18.6,2,14.3,14.5,0.9
-Settings,Marketing Group,External Email,Auto,24,6,3.3,1,7.1,25.0,4.2
+Settings,Brands,The agency's brand,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Settings,Brands,The agency's brand,Home,837,128,100.0,5,100.0,15.3,0.6
+Settings,Marketing Group,Not assigned,Auto,363,69,35.8,7,50.0,19.0,1.9
+Settings,Marketing Group,Vertical,Auto,353,71,36.8,4,28.6,20.1,1.1
+Settings,Marketing Group,Affiliate,Auto,250,39,20.2,2,14.3,15.6,0.8
+Settings,Marketing Group,External Email,Auto,28,7,3.6,1,7.1,25.0,3.6
 Settings,Marketing Group,External Retargeting,Auto,21,3,1.6,0,0.0,14.3,0.0
-Settings,Marketing Group,SEO,Auto,8,2,1.1,0,0.0,25.0,0.0
+Settings,Marketing Group,SEO,Auto,9,3,1.6,0,0.0,33.3,0.0
 Settings,Marketing Group,Social,Auto,3,1,0.5,0,0.0,33.3,0.0
-Settings,Marketing Group,Search,Auto,1,0,0.0,0,0.0,0.0,0.0
+Settings,Marketing Group,Search,Auto,2,0,0.0,0,0.0,0.0,0.0
 Settings,Marketing Group,Lifecycle Marketing,Auto,0,0,0.0,0,0.0,,
 Settings,Marketing Group,External Search,Auto,0,0,0.0,0,0.0,,
-Settings,Marketing Group,Not assigned,Home,496,60,48.8,2,40.0,12.1,0.4
-Settings,Marketing Group,Affiliate,Home,211,49,39.8,1,20.0,23.2,0.5
-Settings,Marketing Group,Vertical,Home,80,13,10.6,2,40.0,16.2,2.5
+Settings,Marketing Group,Not assigned,Home,496,60,46.9,2,40.0,12.1,0.4
+Settings,Marketing Group,Affiliate,Home,236,54,42.2,1,20.0,22.9,0.4
+Settings,Marketing Group,Vertical,Home,92,13,10.2,2,40.0,14.1,2.2
 Settings,Marketing Group,Social,Home,7,1,0.8,0,0.0,14.3,0.0
 Settings,Marketing Group,External Email,Home,3,0,0.0,0,0.0,0.0,0.0
 Settings,Marketing Group,Lifecycle Marketing,Home,2,0,0.0,0,0.0,0.0,0.0
 Settings,Marketing Group,Search,Home,1,0,0.0,0,0.0,0.0,0.0
-Settings,Ad Groups,Maryland (MD) (Top Zips),Auto,409,82,44.8,6,42.9,20.0,1.5
-Settings,Ad Groups,Virginia (VA) (Top Zips),Auto,334,63,34.4,4,28.6,18.9,1.2
-Settings,Ad Groups,Virginia (VA) (Minus Top Zips),Auto,137,21,11.5,4,28.6,15.3,2.9
-Settings,Ad Groups,Delaware (DE) (Top Zips),Auto,59,10,5.5,0,0.0,16.9,0.0
-Settings,Ad Groups,Virginia (VA),Auto,43,6,3.3,0,0.0,14.0,0.0
+Settings,Ad Groups,Maryland (MD) (Top Zips),Auto,433,88,45.6,6,42.9,20.3,1.4
+Settings,Ad Groups,Virginia (VA) (Top Zips),Auto,334,63,32.6,4,28.6,18.9,1.2
+Settings,Ad Groups,Virginia (VA) (Minus Top Zips),Auto,137,21,10.9,4,28.6,15.3,2.9
+Settings,Ad Groups,Delaware (DE) (Top Zips),Auto,72,14,7.3,0,0.0,19.4,0.0
+Settings,Ad Groups,Virginia (VA),Auto,43,6,3.1,0,0.0,14.0,0.0
 Settings,Ad Groups,Maryland (MD),Auto,7,1,0.5,0,0.0,14.3,0.0
 Settings,Ad Groups,Delaware (DE),Auto,3,0,0.0,0,0.0,0.0,0.0
-Settings,Ad Groups,Maryland (MD) (High Converting),Home,317,65,52.8,5,100.0,20.5,1.6
-Settings,Ad Groups,Maryland (MD),Home,154,13,10.6,0,0.0,8.4,0.0
-Settings,Ad Groups,Delaware (DE) (High Converting),Home,101,26,21.1,0,0.0,25.7,0.0
-Settings,Ad Groups,Virginia (VA),Home,95,7,5.7,0,0.0,7.4,0.0
-Settings,Ad Groups,Delaware (DE),Home,76,6,4.9,0,0.0,7.9,0.0
-Settings,Ad Groups,Virginia (VA) (High Converting),Home,57,6,4.9,0,0.0,10.5,0.0
-Timeframe,Day of Week,Monday,Auto,191,39,21.3,5,35.7,20.4,2.6
-Timeframe,Day of Week,Tuesday,Auto,198,36,19.7,5,35.7,18.2,2.5
-Timeframe,Day of Week,Wednesday,Auto,205,44,24.0,3,21.4,21.5,1.5
-Timeframe,Day of Week,Thursday,Auto,208,35,19.1,1,7.1,16.8,0.5
-Timeframe,Day of Week,Friday,Auto,171,28,15.3,0,0.0,16.4,0.0
+Settings,Ad Groups,Maryland (MD) (High Converting),Home,335,67,52.3,5,100.0,20.0,1.5
+Settings,Ad Groups,Maryland (MD),Home,154,13,10.2,0,0.0,8.4,0.0
+Settings,Ad Groups,Delaware (DE) (High Converting),Home,120,29,22.7,0,0.0,24.2,0.0
+Settings,Ad Groups,Virginia (VA),Home,95,7,5.5,0,0.0,7.4,0.0
+Settings,Ad Groups,Delaware (DE),Home,76,6,4.7,0,0.0,7.9,0.0
+Settings,Ad Groups,Virginia (VA) (High Converting),Home,57,6,4.7,0,0.0,10.5,0.0
+Timeframe,Day of Week,Monday,Auto,203,43,22.3,5,35.7,21.2,2.5
+Timeframe,Day of Week,Tuesday,Auto,207,39,20.2,5,35.7,18.8,2.4
+Timeframe,Day of Week,Wednesday,Auto,213,47,24.4,3,21.4,22.1,1.4
+Timeframe,Day of Week,Thursday,Auto,211,35,18.1,1,7.1,16.6,0.5
+Timeframe,Day of Week,Friday,Auto,176,28,14.5,0,0.0,15.9,0.0
 Timeframe,Day of Week,Saturday,Auto,19,1,0.5,0,0.0,5.3,0.0
-Timeframe,Day of Week,Monday,Home,164,18,14.6,0,0.0,11.0,0.0
-Timeframe,Day of Week,Tuesday,Home,163,25,20.3,1,20.0,15.3,0.6
-Timeframe,Day of Week,Wednesday,Home,181,29,23.6,1,20.0,16.0,0.6
-Timeframe,Day of Week,Thursday,Home,145,24,19.5,0,0.0,16.6,0.0
-Timeframe,Day of Week,Friday,Home,147,27,22.0,3,60.0,18.4,2.0
+Timeframe,Day of Week,Monday,Home,182,20,15.6,0,0.0,11.0,0.0
+Timeframe,Day of Week,Tuesday,Home,167,25,19.5,1,20.0,15.0,0.6
+Timeframe,Day of Week,Wednesday,Home,191,29,22.7,1,20.0,15.2,0.5
+Timeframe,Day of Week,Thursday,Home,149,27,21.1,0,0.0,18.1,0.0
+Timeframe,Day of Week,Friday,Home,148,27,21.1,3,60.0,18.2,2.0
 Timeframe,Hour,8 AM Eastern,Auto,3,0,0.0,0,0.0,0.0,0.0
-Timeframe,Hour,9 AM Eastern,Auto,235,49,26.8,3,21.4,20.9,1.3
-Timeframe,Hour,10 AM Eastern,Auto,269,44,24.0,4,28.6,16.4,1.5
-Timeframe,Hour,11 AM Eastern,Auto,194,42,23.0,2,14.3,21.6,1.0
-Timeframe,Hour,12 PM Eastern,Auto,108,12,6.6,2,14.3,11.1,1.9
-Timeframe,Hour,1 PM Eastern,Auto,58,12,6.6,2,14.3,20.7,3.4
-Timeframe,Hour,2 PM Eastern,Auto,49,10,5.5,0,0.0,20.4,0.0
-Timeframe,Hour,3 PM Eastern,Auto,47,8,4.4,1,7.1,17.0,2.1
-Timeframe,Hour,4 PM Eastern,Auto,21,6,3.3,0,0.0,28.6,0.0
+Timeframe,Hour,9 AM Eastern,Auto,235,49,25.4,3,21.4,20.9,1.3
+Timeframe,Hour,10 AM Eastern,Auto,274,45,23.3,4,28.6,16.4,1.5
+Timeframe,Hour,11 AM Eastern,Auto,202,44,22.8,2,14.3,21.8,1.0
+Timeframe,Hour,12 PM Eastern,Auto,116,15,7.8,2,14.3,12.9,1.7
+Timeframe,Hour,1 PM Eastern,Auto,61,13,6.7,2,14.3,21.3,3.3
+Timeframe,Hour,2 PM Eastern,Auto,57,12,6.2,0,0.0,21.1,0.0
+Timeframe,Hour,3 PM Eastern,Auto,50,9,4.7,1,7.1,18.0,2.0
+Timeframe,Hour,4 PM Eastern,Auto,23,6,3.1,0,0.0,26.1,0.0
 Timeframe,Hour,5 PM Eastern,Auto,0,0,0.0,0,0.0,,
 Timeframe,Hour,6 PM Eastern,Auto,1,0,0.0,0,0.0,0.0,0.0
 Timeframe,Hour,7 PM Eastern,Auto,4,0,0.0,0,0.0,0.0,0.0
 Timeframe,Hour,8 PM Eastern,Auto,1,0,0.0,0,0.0,0.0,0.0
 Timeframe,Hour,9 PM Eastern,Auto,2,0,0.0,0,0.0,0.0,0.0
-Timeframe,Hour,9 AM Eastern,Home,70,12,9.8,0,0.0,17.1,0.0
-Timeframe,Hour,10 AM Eastern,Home,185,27,22.0,1,20.0,14.6,0.5
-Timeframe,Hour,11 AM Eastern,Home,132,22,17.9,1,20.0,16.7,0.8
-Timeframe,Hour,12 PM Eastern,Home,118,10,8.1,0,0.0,8.5,0.0
-Timeframe,Hour,1 PM Eastern,Home,92,15,12.2,1,20.0,16.3,1.1
-Timeframe,Hour,2 PM Eastern,Home,98,22,17.9,1,20.0,22.4,1.0
-Timeframe,Hour,3 PM Eastern,Home,61,9,7.3,1,20.0,14.8,1.6
-Timeframe,Hour,4 PM Eastern,Home,44,6,4.9,0,0.0,13.6,0.0
+Timeframe,Hour,9 AM Eastern,Home,72,14,10.9,0,0.0,19.4,0.0
+Timeframe,Hour,10 AM Eastern,Home,187,27,21.1,1,20.0,14.4,0.5
+Timeframe,Hour,11 AM Eastern,Home,139,24,18.8,1,20.0,17.3,0.7
+Timeframe,Hour,12 PM Eastern,Home,131,11,8.6,0,0.0,8.4,0.0
+Timeframe,Hour,1 PM Eastern,Home,96,15,11.7,1,20.0,15.6,1.0
+Timeframe,Hour,2 PM Eastern,Home,100,22,17.2,1,20.0,22.0,1.0
+Timeframe,Hour,3 PM Eastern,Home,67,9,7.0,1,20.0,13.4,1.5
+Timeframe,Hour,4 PM Eastern,Home,45,6,4.7,0,0.0,13.3,0.0
 Timeframe,Date,2026-01-27,Auto,2,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-01-28,Auto,1,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-01-29,Auto,2,0,0.0,0,0.0,0.0,0.0
@@ -78,10 +78,10 @@ Timeframe,Date,2026-02-06,Auto,4,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-02-10,Auto,3,1,0.5,0,0.0,33.3,0.0
 Timeframe,Date,2026-02-11,Auto,0,0,0.0,0,0.0,,
 Timeframe,Date,2026-02-12,Auto,1,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-02-13,Auto,3,2,1.1,0,0.0,66.7,0.0
+Timeframe,Date,2026-02-13,Auto,3,2,1.0,0,0.0,66.7,0.0
 Timeframe,Date,2026-02-16,Auto,6,1,0.5,0,0.0,16.7,0.0
 Timeframe,Date,2026-02-17,Auto,4,1,0.5,0,0.0,25.0,0.0
-Timeframe,Date,2026-02-18,Auto,6,2,1.1,1,7.1,33.3,16.7
+Timeframe,Date,2026-02-18,Auto,6,2,1.0,1,7.1,33.3,16.7
 Timeframe,Date,2026-02-19,Auto,6,1,0.5,0,0.0,16.7,0.0
 Timeframe,Date,2026-02-20,Auto,3,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-02-23,Auto,6,1,0.5,0,0.0,16.7,0.0
@@ -92,44 +92,44 @@ Timeframe,Date,2026-02-27,Auto,0,0,0.0,0,0.0,,
 Timeframe,Date,2026-03-02,Auto,1,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-03-03,Auto,2,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-03-05,Auto,4,1,0.5,0,0.0,25.0,0.0
-Timeframe,Date,2026-03-06,Auto,6,2,1.1,0,0.0,33.3,0.0
-Timeframe,Date,2026-03-09,Auto,5,2,1.1,0,0.0,40.0,0.0
+Timeframe,Date,2026-03-06,Auto,6,2,1.0,0,0.0,33.3,0.0
+Timeframe,Date,2026-03-09,Auto,5,2,1.0,0,0.0,40.0,0.0
 Timeframe,Date,2026-03-10,Auto,7,3,1.6,0,0.0,42.9,0.0
 Timeframe,Date,2026-03-11,Auto,6,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-03-12,Auto,4,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-03-13,Auto,2,1,0.5,0,0.0,50.0,0.0
-Timeframe,Date,2026-03-16,Auto,7,4,2.2,2,14.3,57.1,28.6
+Timeframe,Date,2026-03-16,Auto,7,4,2.1,2,14.3,57.1,28.6
 Timeframe,Date,2026-03-17,Auto,7,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-03-18,Auto,7,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-03-19,Auto,6,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-03-20,Auto,4,1,0.5,0,0.0,25.0,0.0
 Timeframe,Date,2026-03-23,Auto,4,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-03-24,Auto,7,2,1.1,1,7.1,28.6,14.3
-Timeframe,Date,2026-03-25,Auto,4,2,1.1,0,0.0,50.0,0.0
+Timeframe,Date,2026-03-24,Auto,7,2,1.0,1,7.1,28.6,14.3
+Timeframe,Date,2026-03-25,Auto,4,2,1.0,0,0.0,50.0,0.0
 Timeframe,Date,2026-03-26,Auto,5,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-03-27,Auto,5,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-03-30,Auto,4,2,1.1,0,0.0,50.0,0.0
-Timeframe,Date,2026-03-31,Auto,6,2,1.1,0,0.0,33.3,0.0
+Timeframe,Date,2026-03-30,Auto,4,2,1.0,0,0.0,50.0,0.0
+Timeframe,Date,2026-03-31,Auto,6,2,1.0,0,0.0,33.3,0.0
 Timeframe,Date,2026-04-01,Auto,8,3,1.6,0,0.0,37.5,0.0
-Timeframe,Date,2026-04-02,Auto,8,2,1.1,0,0.0,25.0,0.0
-Timeframe,Date,2026-04-03,Auto,8,2,1.1,0,0.0,25.0,0.0
+Timeframe,Date,2026-04-02,Auto,8,2,1.0,0,0.0,25.0,0.0
+Timeframe,Date,2026-04-03,Auto,8,2,1.0,0,0.0,25.0,0.0
 Timeframe,Date,2026-04-06,Auto,4,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-04-07,Auto,8,2,1.1,0,0.0,25.0,0.0
+Timeframe,Date,2026-04-07,Auto,8,2,1.0,0,0.0,25.0,0.0
 Timeframe,Date,2026-04-08,Auto,8,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-04-09,Auto,9,2,1.1,0,0.0,22.2,0.0
+Timeframe,Date,2026-04-09,Auto,9,2,1.0,0,0.0,22.2,0.0
 Timeframe,Date,2026-04-10,Auto,5,1,0.5,0,0.0,20.0,0.0
 Timeframe,Date,2026-04-13,Auto,5,1,0.5,0,0.0,20.0,0.0
 Timeframe,Date,2026-04-14,Auto,5,1,0.5,0,0.0,20.0,0.0
 Timeframe,Date,2026-04-15,Auto,4,3,1.6,0,0.0,75.0,0.0
 Timeframe,Date,2026-04-16,Auto,9,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-04-17,Auto,1,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-04-20,Auto,4,2,1.1,1,7.1,50.0,25.0
+Timeframe,Date,2026-04-20,Auto,4,2,1.0,1,7.1,50.0,25.0
 Timeframe,Date,2026-04-21,Auto,2,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-04-22,Auto,3,1,0.5,0,0.0,33.3,0.0
 Timeframe,Date,2026-04-23,Auto,0,0,0.0,0,0.0,,
 Timeframe,Date,2026-04-24,Auto,3,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-04-27,Auto,6,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-04-28,Auto,4,2,1.1,1,7.1,50.0,25.0
+Timeframe,Date,2026-04-28,Auto,4,2,1.0,1,7.1,50.0,25.0
 Timeframe,Date,2026-04-29,Auto,9,1,0.5,0,0.0,11.1,0.0
 Timeframe,Date,2026-04-30,Auto,1,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-05-01,Auto,5,0,0.0,0,0.0,0.0,0.0
@@ -137,7 +137,7 @@ Timeframe,Date,2026-05-02,Auto,3,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-05-04,Auto,7,1,0.5,0,0.0,14.3,0.0
 Timeframe,Date,2026-05-05,Auto,5,1,0.5,0,0.0,20.0,0.0
 Timeframe,Date,2026-05-06,Auto,5,1,0.5,0,0.0,20.0,0.0
-Timeframe,Date,2026-05-07,Auto,5,2,1.1,1,7.1,40.0,20.0
+Timeframe,Date,2026-05-07,Auto,5,2,1.0,1,7.1,40.0,20.0
 Timeframe,Date,2026-05-08,Auto,6,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-05-09,Auto,4,1,0.5,0,0.0,25.0,0.0
 Timeframe,Date,2026-05-11,Auto,4,1,0.5,0,0.0,25.0,0.0
@@ -154,8 +154,8 @@ Timeframe,Date,2026-05-22,Auto,5,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-05-23,Auto,2,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-05-25,Auto,4,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-05-26,Auto,5,1,0.5,0,0.0,20.0,0.0
-Timeframe,Date,2026-05-27,Auto,5,2,1.1,0,0.0,40.0,0.0
-Timeframe,Date,2026-05-28,Auto,5,2,1.1,0,0.0,40.0,0.0
+Timeframe,Date,2026-05-27,Auto,5,2,1.0,0,0.0,40.0,0.0
+Timeframe,Date,2026-05-28,Auto,5,2,1.0,0,0.0,40.0,0.0
 Timeframe,Date,2026-05-29,Auto,4,1,0.5,0,0.0,25.0,0.0
 Timeframe,Date,2026-05-30,Auto,5,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-06-01,Auto,2,0,0.0,0,0.0,0.0,0.0
@@ -167,14 +167,14 @@ Timeframe,Date,2026-06-06,Auto,3,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-06-08,Auto,5,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-06-09,Auto,5,1,0.5,1,7.1,20.0,20.0
 Timeframe,Date,2026-06-10,Auto,6,1,0.5,0,0.0,16.7,0.0
-Timeframe,Date,2026-06-11,Auto,7,2,1.1,0,0.0,28.6,0.0
+Timeframe,Date,2026-06-11,Auto,7,2,1.0,0,0.0,28.6,0.0
 Timeframe,Date,2026-06-12,Auto,7,1,0.5,0,0.0,14.3,0.0
-Timeframe,Date,2026-06-15,Auto,6,2,1.1,0,0.0,33.3,0.0
+Timeframe,Date,2026-06-15,Auto,6,2,1.0,0,0.0,33.3,0.0
 Timeframe,Date,2026-06-16,Auto,3,1,0.5,0,0.0,33.3,0.0
 Timeframe,Date,2026-06-17,Auto,6,1,0.5,0,0.0,16.7,0.0
 Timeframe,Date,2026-06-18,Auto,5,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-06-19,Auto,7,1,0.5,0,0.0,14.3,0.0
-Timeframe,Date,2026-06-22,Auto,7,2,1.1,0,0.0,28.6,0.0
+Timeframe,Date,2026-06-22,Auto,7,2,1.0,0,0.0,28.6,0.0
 Timeframe,Date,2026-06-23,Auto,7,3,1.6,0,0.0,42.9,0.0
 Timeframe,Date,2026-06-24,Auto,4,1,0.5,0,0.0,25.0,0.0
 Timeframe,Date,2026-06-25,Auto,5,0,0.0,0,0.0,0.0,0.0
@@ -183,19 +183,19 @@ Timeframe,Date,2026-06-29,Auto,3,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-06-30,Auto,7,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-07-01,Auto,6,1,0.5,0,0.0,16.7,0.0
 Timeframe,Date,2026-07-02,Auto,7,3,1.6,0,0.0,42.9,0.0
-Timeframe,Date,2026-07-03,Auto,7,2,1.1,0,0.0,28.6,0.0
+Timeframe,Date,2026-07-03,Auto,7,2,1.0,0,0.0,28.6,0.0
 Timeframe,Date,2026-07-06,Auto,6,1,0.5,0,0.0,16.7,0.0
 Timeframe,Date,2026-07-07,Auto,5,1,0.5,0,0.0,20.0,0.0
 Timeframe,Date,2026-07-08,Auto,5,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-07-09,Auto,9,2,1.1,0,0.0,22.2,0.0
+Timeframe,Date,2026-07-09,Auto,9,2,1.0,0,0.0,22.2,0.0
 Timeframe,Date,2026-07-10,Auto,5,3,1.6,0,0.0,60.0,0.0
 Timeframe,Date,2026-07-13,Auto,7,1,0.5,0,0.0,14.3,0.0
 Timeframe,Date,2026-07-14,Auto,5,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-07-15,Auto,6,3,1.6,1,7.1,50.0,16.7
 Timeframe,Date,2026-07-16,Auto,7,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-07-17,Auto,8,2,1.1,0,0.0,25.0,0.0
+Timeframe,Date,2026-07-17,Auto,8,2,1.0,0,0.0,25.0,0.0
 Timeframe,Date,2026-07-20,Auto,9,3,1.6,0,0.0,33.3,0.0
-Timeframe,Date,2026-07-21,Auto,4,2,1.1,0,0.0,50.0,0.0
+Timeframe,Date,2026-07-21,Auto,4,2,1.0,0,0.0,50.0,0.0
 Timeframe,Date,2026-07-22,Auto,9,3,1.6,0,0.0,33.3,0.0
 Timeframe,Date,2026-07-23,Auto,6,1,0.5,0,0.0,16.7,0.0
 Timeframe,Date,2026-07-24,Auto,8,1,0.5,0,0.0,12.5,0.0
@@ -205,20 +205,20 @@ Timeframe,Date,2026-07-29,Auto,7,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-07-30,Auto,7,1,0.5,0,0.0,14.3,0.0
 Timeframe,Date,2026-07-31,Auto,3,1,0.5,0,0.0,33.3,0.0
 Timeframe,Date,2026-08-03,Auto,9,3,1.6,0,0.0,33.3,0.0
-Timeframe,Date,2026-08-04,Auto,8,2,1.1,0,0.0,25.0,0.0
-Timeframe,Date,2026-08-05,Auto,6,2,1.1,0,0.0,33.3,0.0
-Timeframe,Date,2026-08-06,Auto,7,2,1.1,0,0.0,28.6,0.0
+Timeframe,Date,2026-08-04,Auto,8,2,1.0,0,0.0,25.0,0.0
+Timeframe,Date,2026-08-05,Auto,6,2,1.0,0,0.0,33.3,0.0
+Timeframe,Date,2026-08-06,Auto,7,2,1.0,0,0.0,28.6,0.0
 Timeframe,Date,2026-08-07,Auto,2,1,0.5,0,0.0,50.0,0.0
 Timeframe,Date,2026-08-10,Auto,5,1,0.5,1,7.1,20.0,20.0
 Timeframe,Date,2026-08-11,Auto,7,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-08-12,Auto,7,2,1.1,0,0.0,28.6,0.0
+Timeframe,Date,2026-08-12,Auto,7,2,1.0,0,0.0,28.6,0.0
 Timeframe,Date,2026-08-13,Auto,5,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-08-14,Auto,4,2,1.1,0,0.0,50.0,0.0
-Timeframe,Date,2026-08-17,Auto,4,2,1.1,1,7.1,50.0,25.0
+Timeframe,Date,2026-08-14,Auto,4,2,1.0,0,0.0,50.0,0.0
+Timeframe,Date,2026-08-17,Auto,4,2,1.0,1,7.1,50.0,25.0
 Timeframe,Date,2026-08-19,Auto,2,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-08-20,Auto,4,1,0.5,0,0.0,25.0,0.0
 Timeframe,Date,2026-08-21,Auto,2,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-08-24,Auto,5,2,1.1,0,0.0,40.0,0.0
+Timeframe,Date,2026-08-24,Auto,5,2,1.0,0,0.0,40.0,0.0
 Timeframe,Date,2026-08-25,Auto,5,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-08-26,Auto,3,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-08-27,Auto,4,1,0.5,0,0.0,25.0,0.0
@@ -226,7 +226,7 @@ Timeframe,Date,2026-08-28,Auto,3,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-08-31,Auto,4,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-09-01,Auto,3,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-09-02,Auto,3,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-09-03,Auto,4,2,1.1,0,0.0,50.0,0.0
+Timeframe,Date,2026-09-03,Auto,4,2,1.0,0,0.0,50.0,0.0
 Timeframe,Date,2026-09-04,Auto,3,1,0.5,0,0.0,33.3,0.0
 Timeframe,Date,2026-09-07,Auto,2,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-09-08,Auto,5,1,0.5,0,0.0,20.0,0.0
@@ -256,7 +256,7 @@ Timeframe,Date,2026-10-09,Auto,0,0,0.0,0,0.0,,
 Timeframe,Date,2026-10-12,Auto,5,1,0.5,0,0.0,20.0,0.0
 Timeframe,Date,2026-10-13,Auto,4,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-10-14,Auto,4,1,0.5,1,7.1,25.0,25.0
-Timeframe,Date,2026-10-15,Auto,4,2,1.1,0,0.0,50.0,0.0
+Timeframe,Date,2026-10-15,Auto,4,2,1.0,0,0.0,50.0,0.0
 Timeframe,Date,2026-10-16,Auto,2,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-10-19,Auto,5,1,0.5,0,0.0,20.0,0.0
 Timeframe,Date,2026-10-20,Auto,7,1,0.5,1,7.1,14.3,14.3
@@ -264,7 +264,7 @@ Timeframe,Date,2026-10-21,Auto,4,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-10-22,Auto,5,3,1.6,0,0.0,60.0,0.0
 Timeframe,Date,2026-10-23,Auto,5,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-10-26,Auto,6,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-10-27,Auto,5,2,1.1,0,0.0,40.0,0.0
+Timeframe,Date,2026-10-27,Auto,5,2,1.0,0,0.0,40.0,0.0
 Timeframe,Date,2026-10-28,Auto,6,1,0.5,0,0.0,16.7,0.0
 Timeframe,Date,2026-10-29,Auto,5,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-10-30,Auto,2,0,0.0,0,0.0,0.0,0.0
@@ -279,10 +279,19 @@ Timeframe,Date,2026-11-11,Auto,3,1,0.5,0,0.0,33.3,0.0
 Timeframe,Date,2026-11-12,Auto,5,1,0.5,0,0.0,20.0,0.0
 Timeframe,Date,2026-11-13,Auto,3,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-11-16,Auto,3,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-11-17,Auto,6,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-11-18,Auto,6,0,0.0,0,0.0,0.0,0.0
+Timeframe,Date,2026-11-17,Auto,6,1,0.5,0,0.0,16.7,0.0
+Timeframe,Date,2026-11-18,Auto,6,1,0.5,0,0.0,16.7,0.0
 Timeframe,Date,2026-11-19,Auto,3,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-11-20,Auto,6,0,0.0,0,0.0,0.0,0.0
+Timeframe,Date,2026-11-23,Auto,2,1,0.5,0,0.0,50.0,0.0
+Timeframe,Date,2026-11-30,Auto,6,2,1.0,0,0.0,33.3,0.0
+Timeframe,Date,2026-12-01,Auto,4,2,1.0,0,0.0,50.0,0.0
+Timeframe,Date,2026-12-02,Auto,4,2,1.0,0,0.0,50.0,0.0
+Timeframe,Date,2026-12-03,Auto,3,0,0.0,0,0.0,0.0,0.0
+Timeframe,Date,2026-12-04,Auto,5,0,0.0,0,0.0,0.0,0.0
+Timeframe,Date,2026-12-07,Auto,4,1,0.5,0,0.0,25.0,0.0
+Timeframe,Date,2026-12-08,Auto,5,0,0.0,0,0.0,0.0,0.0
+Timeframe,Date,2026-12-09,Auto,4,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2025-10-06,Home,6,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2025-10-07,Home,5,1,0.8,0,0.0,20.0,0.0
 Timeframe,Date,2025-10-08,Home,7,1,0.8,0,0.0,14.3,0.0
@@ -343,7 +352,7 @@ Timeframe,Date,2026-01-20,Home,5,1,0.8,0,0.0,20.0,0.0
 Timeframe,Date,2026-01-21,Home,5,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-01-22,Home,2,1,0.8,0,0.0,50.0,0.0
 Timeframe,Date,2026-01-23,Home,5,1,0.8,0,0.0,20.0,0.0
-Timeframe,Date,2026-01-26,Home,5,3,2.4,0,0.0,60.0,0.0
+Timeframe,Date,2026-01-26,Home,5,3,2.3,0,0.0,60.0,0.0
 Timeframe,Date,2026-01-27,Home,3,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-01-28,Home,4,1,0.8,0,0.0,25.0,0.0
 Timeframe,Date,2026-01-29,Home,2,1,0.8,0,0.0,50.0,0.0
@@ -434,7 +443,7 @@ Timeframe,Date,2026-06-01,Home,2,1,0.8,0,0.0,50.0,0.0
 Timeframe,Date,2026-06-02,Home,2,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-06-03,Home,4,2,1.6,0,0.0,50.0,0.0
 Timeframe,Date,2026-06-04,Home,1,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-06-05,Home,3,3,2.4,1,20.0,100.0,33.3
+Timeframe,Date,2026-06-05,Home,3,3,2.3,1,20.0,100.0,33.3
 Timeframe,Date,2026-06-08,Home,2,1,0.8,0,0.0,50.0,0.0
 Timeframe,Date,2026-06-09,Home,3,2,1.6,0,0.0,66.7,0.0
 Timeframe,Date,2026-06-10,Home,2,0,0.0,0,0.0,0.0,0.0
@@ -552,203 +561,225 @@ Timeframe,Date,2026-11-13,Home,3,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-11-16,Home,3,0,0.0,0,0.0,0.0,0.0
 Timeframe,Date,2026-11-17,Home,0,0,0.0,0,0.0,,
 Timeframe,Date,2026-11-18,Home,2,0,0.0,0,0.0,0.0,0.0
-Timeframe,Date,2026-11-19,Home,4,0,0.0,0,0.0,0.0,0.0
+Timeframe,Date,2026-11-19,Home,4,1,0.8,0,0.0,25.0,0.0
 Timeframe,Date,2026-11-20,Home,2,0,0.0,0,0.0,0.0,0.0
+Timeframe,Date,2026-11-23,Home,5,0,0.0,0,0.0,0.0,0.0
+Timeframe,Date,2026-11-30,Home,6,2,1.6,0,0.0,33.3,0.0
+Timeframe,Date,2026-12-01,Home,2,0,0.0,0,0.0,0.0,0.0
+Timeframe,Date,2026-12-02,Home,4,0,0.0,0,0.0,0.0,0.0
+Timeframe,Date,2026-12-03,Home,4,2,1.6,0,0.0,50.0,0.0
+Timeframe,Date,2026-12-04,Home,1,0,0.0,0,0.0,0.0,0.0
+Timeframe,Date,2026-12-07,Home,7,0,0.0,0,0.0,0.0,0.0
+Timeframe,Date,2026-12-08,Home,2,0,0.0,0,0.0,0.0,0.0
+Timeframe,Date,2026-12-09,Home,6,0,0.0,0,0.0,0.0,0.0
 Timeframe,Week,2026-01-26,Auto,7,1,0.5,0,0.0,14.3,0.0
 Timeframe,Week,2026-02-02,Auto,13,1,0.5,0,0.0,7.7,0.0
 Timeframe,Week,2026-02-09,Auto,7,3,1.6,0,0.0,42.9,0.0
-Timeframe,Week,2026-02-16,Auto,25,5,2.7,1,7.1,20.0,4.0
-Timeframe,Week,2026-02-23,Auto,14,2,1.1,0,0.0,14.3,0.0
+Timeframe,Week,2026-02-16,Auto,25,5,2.6,1,7.1,20.0,4.0
+Timeframe,Week,2026-02-23,Auto,14,2,1.0,0,0.0,14.3,0.0
 Timeframe,Week,2026-03-02,Auto,13,3,1.6,0,0.0,23.1,0.0
-Timeframe,Week,2026-03-09,Auto,24,6,3.3,0,0.0,25.0,0.0
-Timeframe,Week,2026-03-16,Auto,31,5,2.7,2,14.3,16.1,6.5
-Timeframe,Week,2026-03-23,Auto,25,4,2.2,1,7.1,16.0,4.0
-Timeframe,Week,2026-03-30,Auto,34,11,6.0,0,0.0,32.4,0.0
-Timeframe,Week,2026-04-06,Auto,34,5,2.7,0,0.0,14.7,0.0
-Timeframe,Week,2026-04-13,Auto,24,5,2.7,0,0.0,20.8,0.0
+Timeframe,Week,2026-03-09,Auto,24,6,3.1,0,0.0,25.0,0.0
+Timeframe,Week,2026-03-16,Auto,31,5,2.6,2,14.3,16.1,6.5
+Timeframe,Week,2026-03-23,Auto,25,4,2.1,1,7.1,16.0,4.0
+Timeframe,Week,2026-03-30,Auto,34,11,5.7,0,0.0,32.4,0.0
+Timeframe,Week,2026-04-06,Auto,34,5,2.6,0,0.0,14.7,0.0
+Timeframe,Week,2026-04-13,Auto,24,5,2.6,0,0.0,20.8,0.0
 Timeframe,Week,2026-04-20,Auto,12,3,1.6,1,7.1,25.0,8.3
 Timeframe,Week,2026-04-27,Auto,28,3,1.6,1,7.1,10.7,3.6
-Timeframe,Week,2026-05-04,Auto,32,6,3.3,1,7.1,18.8,3.1
+Timeframe,Week,2026-05-04,Auto,32,6,3.1,1,7.1,18.8,3.1
 Timeframe,Week,2026-05-11,Auto,25,3,1.6,0,0.0,12.0,0.0
 Timeframe,Week,2026-05-18,Auto,23,3,1.6,0,0.0,13.0,0.0
-Timeframe,Week,2026-05-25,Auto,28,6,3.3,0,0.0,21.4,0.0
+Timeframe,Week,2026-05-25,Auto,28,6,3.1,0,0.0,21.4,0.0
 Timeframe,Week,2026-06-01,Auto,21,3,1.6,0,0.0,14.3,0.0
-Timeframe,Week,2026-06-08,Auto,30,5,2.7,1,7.1,16.7,3.3
-Timeframe,Week,2026-06-15,Auto,27,5,2.7,0,0.0,18.5,0.0
-Timeframe,Week,2026-06-22,Auto,29,6,3.3,0,0.0,20.7,0.0
-Timeframe,Week,2026-06-29,Auto,30,6,3.3,0,0.0,20.0,0.0
-Timeframe,Week,2026-07-06,Auto,30,7,3.8,0,0.0,23.3,0.0
-Timeframe,Week,2026-07-13,Auto,33,6,3.3,1,7.1,18.2,3.0
-Timeframe,Week,2026-07-20,Auto,36,10,5.5,0,0.0,27.8,0.0
-Timeframe,Week,2026-07-27,Auto,33,4,2.2,0,0.0,12.1,0.0
-Timeframe,Week,2026-08-03,Auto,32,10,5.5,0,0.0,31.2,0.0
-Timeframe,Week,2026-08-10,Auto,28,5,2.7,1,7.1,17.9,3.6
+Timeframe,Week,2026-06-08,Auto,30,5,2.6,1,7.1,16.7,3.3
+Timeframe,Week,2026-06-15,Auto,27,5,2.6,0,0.0,18.5,0.0
+Timeframe,Week,2026-06-22,Auto,29,6,3.1,0,0.0,20.7,0.0
+Timeframe,Week,2026-06-29,Auto,30,6,3.1,0,0.0,20.0,0.0
+Timeframe,Week,2026-07-06,Auto,30,7,3.6,0,0.0,23.3,0.0
+Timeframe,Week,2026-07-13,Auto,33,6,3.1,1,7.1,18.2,3.0
+Timeframe,Week,2026-07-20,Auto,36,10,5.2,0,0.0,27.8,0.0
+Timeframe,Week,2026-07-27,Auto,33,4,2.1,0,0.0,12.1,0.0
+Timeframe,Week,2026-08-03,Auto,32,10,5.2,0,0.0,31.2,0.0
+Timeframe,Week,2026-08-10,Auto,28,5,2.6,1,7.1,17.9,3.6
 Timeframe,Week,2026-08-17,Auto,12,3,1.6,1,7.1,25.0,8.3
 Timeframe,Week,2026-08-24,Auto,20,3,1.6,0,0.0,15.0,0.0
 Timeframe,Week,2026-08-31,Auto,17,3,1.6,0,0.0,17.6,0.0
-Timeframe,Week,2026-09-07,Auto,16,5,2.7,0,0.0,31.2,0.0
-Timeframe,Week,2026-09-14,Auto,14,2,1.1,0,0.0,14.3,0.0
-Timeframe,Week,2026-09-21,Auto,24,6,3.3,0,0.0,25.0,0.0
-Timeframe,Week,2026-09-28,Auto,22,2,1.1,0,0.0,9.1,0.0
+Timeframe,Week,2026-09-07,Auto,16,5,2.6,0,0.0,31.2,0.0
+Timeframe,Week,2026-09-14,Auto,14,2,1.0,0,0.0,14.3,0.0
+Timeframe,Week,2026-09-21,Auto,24,6,3.1,0,0.0,25.0,0.0
+Timeframe,Week,2026-09-28,Auto,22,2,1.0,0,0.0,9.1,0.0
 Timeframe,Week,2026-10-05,Auto,11,1,0.5,0,0.0,9.1,0.0
-Timeframe,Week,2026-10-12,Auto,19,4,2.2,1,7.1,21.1,5.3
-Timeframe,Week,2026-10-19,Auto,26,5,2.7,1,7.1,19.2,3.8
+Timeframe,Week,2026-10-12,Auto,19,4,2.1,1,7.1,21.1,5.3
+Timeframe,Week,2026-10-19,Auto,26,5,2.6,1,7.1,19.2,3.8
 Timeframe,Week,2026-10-26,Auto,24,3,1.6,0,0.0,12.5,0.0
 Timeframe,Week,2026-11-02,Auto,20,1,0.5,1,7.1,5.0,5.0
 Timeframe,Week,2026-11-09,Auto,15,3,1.6,0,0.0,20.0,0.0
-Timeframe,Week,2026-11-16,Auto,24,0,0.0,0,0.0,0.0,0.0
+Timeframe,Week,2026-11-16,Auto,24,2,1.0,0,0.0,8.3,0.0
+Timeframe,Week,2026-11-23,Auto,2,1,0.5,0,0.0,50.0,0.0
+Timeframe,Week,2026-11-30,Auto,22,6,3.1,0,0.0,27.3,0.0
+Timeframe,Week,2026-12-07,Auto,13,1,0.5,0,0.0,7.7,0.0
 Timeframe,Week,2025-10-06,Home,25,2,1.6,0,0.0,8.0,0.0
 Timeframe,Week,2025-10-13,Home,24,1,0.8,0,0.0,4.2,0.0
 Timeframe,Week,2025-10-20,Home,15,0,0.0,0,0.0,0.0,0.0
 Timeframe,Week,2025-10-27,Home,19,0,0.0,0,0.0,0.0,0.0
-Timeframe,Week,2025-11-03,Home,27,3,2.4,0,0.0,11.1,0.0
+Timeframe,Week,2025-11-03,Home,27,3,2.3,0,0.0,11.1,0.0
 Timeframe,Week,2025-11-10,Home,27,0,0.0,0,0.0,0.0,0.0
 Timeframe,Week,2025-11-17,Home,25,0,0.0,0,0.0,0.0,0.0
 Timeframe,Week,2025-11-24,Home,20,1,0.8,0,0.0,5.0,0.0
-Timeframe,Week,2025-12-01,Home,21,4,3.3,0,0.0,19.0,0.0
+Timeframe,Week,2025-12-01,Home,21,4,3.1,0,0.0,19.0,0.0
 Timeframe,Week,2025-12-08,Home,10,2,1.6,0,0.0,20.0,0.0
 Timeframe,Week,2025-12-15,Home,8,1,0.8,0,0.0,12.5,0.0
 Timeframe,Week,2026-01-12,Home,13,0,0.0,0,0.0,0.0,0.0
-Timeframe,Week,2026-01-19,Home,20,3,2.4,0,0.0,15.0,0.0
-Timeframe,Week,2026-01-26,Home,18,6,4.9,0,0.0,33.3,0.0
+Timeframe,Week,2026-01-19,Home,20,3,2.3,0,0.0,15.0,0.0
+Timeframe,Week,2026-01-26,Home,18,6,4.7,0,0.0,33.3,0.0
 Timeframe,Week,2026-02-02,Home,23,1,0.8,0,0.0,4.3,0.0
 Timeframe,Week,2026-02-09,Home,13,2,1.6,0,0.0,15.4,0.0
 Timeframe,Week,2026-02-16,Home,13,2,1.6,0,0.0,15.4,0.0
-Timeframe,Week,2026-02-23,Home,18,3,2.4,0,0.0,16.7,0.0
+Timeframe,Week,2026-02-23,Home,18,3,2.3,0,0.0,16.7,0.0
 Timeframe,Week,2026-03-02,Home,13,2,1.6,0,0.0,15.4,0.0
-Timeframe,Week,2026-03-09,Home,7,3,2.4,0,0.0,42.9,0.0
+Timeframe,Week,2026-03-09,Home,7,3,2.3,0,0.0,42.9,0.0
 Timeframe,Week,2026-03-16,Home,17,2,1.6,1,20.0,11.8,5.9
-Timeframe,Week,2026-03-23,Home,13,5,4.1,0,0.0,38.5,0.0
-Timeframe,Week,2026-03-30,Home,10,3,2.4,0,0.0,30.0,0.0
+Timeframe,Week,2026-03-23,Home,13,5,3.9,0,0.0,38.5,0.0
+Timeframe,Week,2026-03-30,Home,10,3,2.3,0,0.0,30.0,0.0
 Timeframe,Week,2026-04-06,Home,12,2,1.6,1,20.0,16.7,8.3
 Timeframe,Week,2026-04-13,Home,12,1,0.8,0,0.0,8.3,0.0
 Timeframe,Week,2026-04-20,Home,13,1,0.8,0,0.0,7.7,0.0
 Timeframe,Week,2026-04-27,Home,17,2,1.6,0,0.0,11.8,0.0
-Timeframe,Week,2026-05-04,Home,14,4,3.3,0,0.0,28.6,0.0
-Timeframe,Week,2026-05-11,Home,17,3,2.4,0,0.0,17.6,0.0
-Timeframe,Week,2026-05-18,Home,15,3,2.4,0,0.0,20.0,0.0
+Timeframe,Week,2026-05-04,Home,14,4,3.1,0,0.0,28.6,0.0
+Timeframe,Week,2026-05-11,Home,17,3,2.3,0,0.0,17.6,0.0
+Timeframe,Week,2026-05-18,Home,15,3,2.3,0,0.0,20.0,0.0
 Timeframe,Week,2026-05-25,Home,14,2,1.6,0,0.0,14.3,0.0
-Timeframe,Week,2026-06-01,Home,12,6,4.9,1,20.0,50.0,8.3
-Timeframe,Week,2026-06-08,Home,12,3,2.4,0,0.0,25.0,0.0
+Timeframe,Week,2026-06-01,Home,12,6,4.7,1,20.0,50.0,8.3
+Timeframe,Week,2026-06-08,Home,12,3,2.3,0,0.0,25.0,0.0
 Timeframe,Week,2026-06-15,Home,7,1,0.8,0,0.0,14.3,0.0
 Timeframe,Week,2026-06-22,Home,13,1,0.8,0,0.0,7.7,0.0
 Timeframe,Week,2026-06-29,Home,16,2,1.6,1,20.0,12.5,6.2
-Timeframe,Week,2026-07-06,Home,12,5,4.1,0,0.0,41.7,0.0
+Timeframe,Week,2026-07-06,Home,12,5,3.9,0,0.0,41.7,0.0
 Timeframe,Week,2026-07-13,Home,8,2,1.6,1,20.0,25.0,12.5
 Timeframe,Week,2026-07-20,Home,11,1,0.8,0,0.0,9.1,0.0
-Timeframe,Week,2026-07-27,Home,19,4,3.3,0,0.0,21.1,0.0
+Timeframe,Week,2026-07-27,Home,19,4,3.1,0,0.0,21.1,0.0
 Timeframe,Week,2026-08-03,Home,16,2,1.6,0,0.0,12.5,0.0
-Timeframe,Week,2026-08-10,Home,12,5,4.1,0,0.0,41.7,0.0
+Timeframe,Week,2026-08-10,Home,12,5,3.9,0,0.0,41.7,0.0
 Timeframe,Week,2026-08-17,Home,5,1,0.8,0,0.0,20.0,0.0
 Timeframe,Week,2026-08-24,Home,13,0,0.0,0,0.0,0.0,0.0
-Timeframe,Week,2026-08-31,Home,11,3,2.4,0,0.0,27.3,0.0
-Timeframe,Week,2026-09-07,Home,10,3,2.4,0,0.0,30.0,0.0
+Timeframe,Week,2026-08-31,Home,11,3,2.3,0,0.0,27.3,0.0
+Timeframe,Week,2026-09-07,Home,10,3,2.3,0,0.0,30.0,0.0
 Timeframe,Week,2026-09-14,Home,14,2,1.6,0,0.0,14.3,0.0
 Timeframe,Week,2026-09-21,Home,11,2,1.6,0,0.0,18.2,0.0
-Timeframe,Week,2026-09-28,Home,11,4,3.3,0,0.0,36.4,0.0
+Timeframe,Week,2026-09-28,Home,11,4,3.1,0,0.0,36.4,0.0
 Timeframe,Week,2026-10-05,Home,10,2,1.6,0,0.0,20.0,0.0
 Timeframe,Week,2026-10-12,Home,10,0,0.0,0,0.0,0.0,0.0
 Timeframe,Week,2026-10-19,Home,8,1,0.8,0,0.0,12.5,0.0
-Timeframe,Week,2026-10-26,Home,13,3,2.4,0,0.0,23.1,0.0
+Timeframe,Week,2026-10-26,Home,13,3,2.3,0,0.0,23.1,0.0
 Timeframe,Week,2026-11-02,Home,9,2,1.6,0,0.0,22.2,0.0
-Timeframe,Week,2026-11-09,Home,13,4,3.3,0,0.0,30.8,0.0
-Timeframe,Week,2026-11-16,Home,11,0,0.0,0,0.0,0.0,0.0
+Timeframe,Week,2026-11-09,Home,13,4,3.1,0,0.0,30.8,0.0
+Timeframe,Week,2026-11-16,Home,11,1,0.8,0,0.0,9.1,0.0
+Timeframe,Week,2026-11-23,Home,5,0,0.0,0,0.0,0.0,0.0
+Timeframe,Week,2026-11-30,Home,17,4,3.1,0,0.0,23.5,0.0
+Timeframe,Week,2026-12-07,Home,15,0,0.0,0,0.0,0.0,0.0
 Timeframe,Month,2026-01,Auto,7,1,0.5,0,0.0,14.3,0.0
-Timeframe,Month,2026-02,Auto,59,11,6.0,1,7.1,18.6,1.7
-Timeframe,Month,2026-03,Auto,103,22,12.0,3,21.4,21.4,2.9
-Timeframe,Month,2026-04,Auto,114,23,12.6,2,14.3,20.2,1.8
-Timeframe,Month,2026-05,Auto,116,18,9.8,1,7.1,15.5,0.9
-Timeframe,Month,2026-06,Auto,117,19,10.4,1,7.1,16.2,0.9
-Timeframe,Month,2026-07,Auto,152,33,18.0,1,7.1,21.7,0.7
-Timeframe,Month,2026-08,Auto,96,21,11.5,2,14.3,21.9,2.1
-Timeframe,Month,2026-09,Auto,80,17,9.3,0,0.0,21.2,0.0
-Timeframe,Month,2026-10,Auto,89,14,7.7,2,14.3,15.7,2.2
-Timeframe,Month,2026-11,Auto,59,4,2.2,1,7.1,6.8,1.7
-Timeframe,Month,2025-10,Home,83,3,2.4,0,0.0,3.6,0.0
-Timeframe,Month,2025-11,Home,99,4,3.3,0,0.0,4.0,0.0
-Timeframe,Month,2025-12,Home,39,7,5.7,0,0.0,17.9,0.0
-Timeframe,Month,2026-01,Home,51,9,7.3,0,0.0,17.6,0.0
-Timeframe,Month,2026-02,Home,67,8,6.5,0,0.0,11.9,0.0
-Timeframe,Month,2026-03,Home,54,13,10.6,1,20.0,24.1,1.9
-Timeframe,Month,2026-04,Home,59,8,6.5,1,20.0,13.6,1.7
-Timeframe,Month,2026-05,Home,61,12,9.8,0,0.0,19.7,0.0
-Timeframe,Month,2026-06,Home,51,12,9.8,2,40.0,23.5,3.9
-Timeframe,Month,2026-07,Home,59,13,10.6,1,20.0,22.0,1.7
-Timeframe,Month,2026-08,Home,48,9,7.3,0,0.0,18.8,0.0
-Timeframe,Month,2026-09,Home,52,12,9.8,0,0.0,23.1,0.0
-Timeframe,Month,2026-10,Home,44,7,5.7,0,0.0,15.9,0.0
-Timeframe,Month,2026-11,Home,33,6,4.9,0,0.0,18.2,0.0
-Timeframe,Quarter,2026 Q1,Auto,169,34,18.6,4,28.6,20.1,2.4
-Timeframe,Quarter,2026 Q2,Auto,347,60,32.8,4,28.6,17.3,1.2
-Timeframe,Quarter,2026 Q3,Auto,328,71,38.8,3,21.4,21.6,0.9
-Timeframe,Quarter,2026 Q4,Auto,148,18,9.8,3,21.4,12.2,2.0
-Timeframe,Quarter,2025 Q4,Home,221,14,11.4,0,0.0,6.3,0.0
-Timeframe,Quarter,2026 Q1,Home,172,30,24.4,1,20.0,17.4,0.6
-Timeframe,Quarter,2026 Q2,Home,171,32,26.0,3,60.0,18.7,1.8
-Timeframe,Quarter,2026 Q3,Home,159,34,27.6,1,20.0,21.4,0.6
-Timeframe,Quarter,2026 Q4,Home,77,13,10.6,0,0.0,16.9,0.0
-Timeframe,Year,2026,Auto,992,183,100.0,14,100.0,18.4,1.4
-Timeframe,Year,2025,Home,221,14,11.4,0,0.0,6.3,0.0
-Timeframe,Year,2026,Home,579,109,88.6,5,100.0,18.8,0.9
-Geography,States,VA,Auto,517,91,49.7,8,57.1,17.6,1.5
-Geography,States,MD,Auto,403,77,42.1,6,42.9,19.1,1.5
-Geography,States,DE,Auto,72,15,8.2,0,0.0,20.8,0.0
-Geography,States,MD,Home,471,78,63.4,5,100.0,16.6,1.1
-Geography,States,DE,Home,177,32,26.0,0,0.0,18.1,0.0
-Geography,States,VA,Home,152,13,10.6,0,0.0,8.6,0.0
-Geography,City,Baltimore,Auto,72,20,10.9,2,14.3,27.8,2.8
-Geography,City,Richmond,Auto,34,9,4.9,2,14.3,26.5,5.9
-Geography,City,Virginia Beach,Auto,29,8,4.4,2,14.3,27.6,6.9
-Geography,City,Norfolk,Auto,23,4,2.2,0,0.0,17.4,0.0
-Geography,City,New Castle,Auto,23,7,3.8,0,0.0,30.4,0.0
+Timeframe,Month,2026-02,Auto,59,11,5.7,1,7.1,18.6,1.7
+Timeframe,Month,2026-03,Auto,103,22,11.4,3,21.4,21.4,2.9
+Timeframe,Month,2026-04,Auto,114,23,11.9,2,14.3,20.2,1.8
+Timeframe,Month,2026-05,Auto,116,18,9.3,1,7.1,15.5,0.9
+Timeframe,Month,2026-06,Auto,117,19,9.8,1,7.1,16.2,0.9
+Timeframe,Month,2026-07,Auto,152,33,17.1,1,7.1,21.7,0.7
+Timeframe,Month,2026-08,Auto,96,21,10.9,2,14.3,21.9,2.1
+Timeframe,Month,2026-09,Auto,80,17,8.8,0,0.0,21.2,0.0
+Timeframe,Month,2026-10,Auto,89,14,7.3,2,14.3,15.7,2.2
+Timeframe,Month,2026-11,Auto,67,9,4.7,1,7.1,13.4,1.5
+Timeframe,Month,2026-12,Auto,29,5,2.6,0,0.0,17.2,0.0
+Timeframe,Month,2025-10,Home,83,3,2.3,0,0.0,3.6,0.0
+Timeframe,Month,2025-11,Home,99,4,3.1,0,0.0,4.0,0.0
+Timeframe,Month,2025-12,Home,39,7,5.5,0,0.0,17.9,0.0
+Timeframe,Month,2026-01,Home,51,9,7.0,0,0.0,17.6,0.0
+Timeframe,Month,2026-02,Home,67,8,6.2,0,0.0,11.9,0.0
+Timeframe,Month,2026-03,Home,54,13,10.2,1,20.0,24.1,1.9
+Timeframe,Month,2026-04,Home,59,8,6.2,1,20.0,13.6,1.7
+Timeframe,Month,2026-05,Home,61,12,9.4,0,0.0,19.7,0.0
+Timeframe,Month,2026-06,Home,51,12,9.4,2,40.0,23.5,3.9
+Timeframe,Month,2026-07,Home,59,13,10.2,1,20.0,22.0,1.7
+Timeframe,Month,2026-08,Home,48,9,7.0,0,0.0,18.8,0.0
+Timeframe,Month,2026-09,Home,52,12,9.4,0,0.0,23.1,0.0
+Timeframe,Month,2026-10,Home,44,7,5.5,0,0.0,15.9,0.0
+Timeframe,Month,2026-11,Home,44,9,7.0,0,0.0,20.5,0.0
+Timeframe,Month,2026-12,Home,26,2,1.6,0,0.0,7.7,0.0
+Timeframe,Quarter,2026 Q1,Auto,169,34,17.6,4,28.6,20.1,2.4
+Timeframe,Quarter,2026 Q2,Auto,347,60,31.1,4,28.6,17.3,1.2
+Timeframe,Quarter,2026 Q3,Auto,328,71,36.8,3,21.4,21.6,0.9
+Timeframe,Quarter,2026 Q4,Auto,185,28,14.5,3,21.4,15.1,1.6
+Timeframe,Quarter,2025 Q4,Home,221,14,10.9,0,0.0,6.3,0.0
+Timeframe,Quarter,2026 Q1,Home,172,30,23.4,1,20.0,17.4,0.6
+Timeframe,Quarter,2026 Q2,Home,171,32,25.0,3,60.0,18.7,1.8
+Timeframe,Quarter,2026 Q3,Home,159,34,26.6,1,20.0,21.4,0.6
+Timeframe,Quarter,2026 Q4,Home,114,18,14.1,0,0.0,15.8,0.0
+Timeframe,Year,2026,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Timeframe,Year,2025,Home,221,14,10.9,0,0.0,6.3,0.0
+Timeframe,Year,2026,Home,616,114,89.1,5,100.0,18.5,0.8
+Geography,States,VA,Auto,517,91,47.2,8,57.1,17.6,1.5
+Geography,States,MD,Auto,427,83,43.0,6,42.9,19.4,1.4
+Geography,States,DE,Auto,85,19,9.8,0,0.0,22.4,0.0
+Geography,States,MD,Home,489,80,62.5,5,100.0,16.4,1.0
+Geography,States,DE,Home,196,35,27.3,0,0.0,17.9,0.0
+Geography,States,VA,Home,152,13,10.2,0,0.0,8.6,0.0
+Geography,City,Baltimore,Auto,83,22,11.4,2,14.3,26.5,2.4
+Geography,City,Richmond,Auto,30,9,4.7,2,14.3,30.0,6.7
+Geography,City,Virginia Beach,Auto,29,8,4.1,2,14.3,27.6,6.9
+Geography,City,New Castle,Auto,25,7,3.6,0,0.0,28.0,0.0
 Geography,City,Glen Burnie,Auto,19,3,1.6,1,7.1,15.8,5.3
 Geography,City,Chesapeake,Auto,19,0,0.0,0,0.0,0.0,0.0
-Geography,City,Newport News,Auto,18,4,2.2,1,7.1,22.2,5.6
-Geography,City,Woodbridge,Auto,17,5,2.7,1,7.1,29.4,5.9
+Geography,City,Norfolk,Auto,18,4,2.1,0,0.0,22.2,0.0
+Geography,City,Newport News,Auto,18,4,2.1,1,7.1,22.2,5.6
+Geography,City,Woodbridge,Auto,17,5,2.6,1,7.1,29.4,5.9
 Geography,City,Hampton,Auto,17,3,1.6,0,0.0,17.6,0.0
-Geography,City,Fort Washington,Auto,16,2,1.1,0,0.0,12.5,0.0
-Geography,City,Hagerstown,Auto,15,4,2.2,1,7.1,26.7,6.7
-Geography,City,Roanoke,Auto,14,2,1.1,0,0.0,14.3,0.0
-Geography,City,Alexandria,Auto,12,4,2.2,0,0.0,33.3,0.0
-Geography,City,Upper Marlboro,Auto,12,4,2.2,0,0.0,33.3,0.0
+Geography,City,Fort Washington,Auto,16,2,1.0,0,0.0,12.5,0.0
+Geography,City,Alexandria,Auto,15,4,2.1,0,0.0,26.7,0.0
+Geography,City,Roanoke,Auto,14,2,1.0,0,0.0,14.3,0.0
+Geography,City,Hagerstown,Auto,12,4,2.1,1,7.1,33.3,8.3
+Geography,City,Upper Marlboro,Auto,12,4,2.1,0,0.0,33.3,0.0
 Geography,City,Salisbury,Auto,12,1,0.5,0,0.0,8.3,0.0
-Geography,City,Clinton,Auto,10,2,1.1,0,0.0,20.0,0.0
-Geography,City,Waldorf,Auto,10,1,0.5,0,0.0,10.0,0.0
-Geography,City,Manassas,Auto,10,2,1.1,0,0.0,20.0,0.0
+Geography,City,Waldorf,Auto,11,1,0.5,0,0.0,9.1,0.0
+Geography,City,Clinton,Auto,10,2,1.0,0,0.0,20.0,0.0
+Geography,City,Dover,Auto,10,2,1.0,0,0.0,20.0,0.0
+Geography,City,Manassas,Auto,10,2,1.0,0,0.0,20.0,0.0
+Geography,City,Millsboro,Auto,9,1,0.5,0,0.0,11.1,0.0
 Geography,City,Lynchburg,Auto,9,0,0.0,0,0.0,0.0,0.0
 Geography,City,Portsmouth,Auto,8,3,1.6,0,0.0,37.5,0.0
+Geography,City,Bowie,Auto,8,0,0.0,0,0.0,0.0,0.0
+Geography,City,Henrico,Auto,8,0,0.0,0,0.0,0.0,0.0
 Geography,City,Middle River,Auto,8,1,0.5,0,0.0,12.5,0.0
-Geography,City,Dover,Auto,8,2,1.1,0,0.0,25.0,0.0
 Geography,City,Elkton,Auto,8,0,0.0,0,0.0,0.0,0.0
-Geography,City,Temple Hills,Auto,7,2,1.1,0,0.0,28.6,0.0
-Geography,City,Henrico,Auto,7,0,0.0,0,0.0,0.0,0.0
-Geography,City,Bowie,Auto,7,0,0.0,0,0.0,0.0,0.0
 Geography,City,Ashburn,Auto,7,0,0.0,0,0.0,0.0,0.0
+Geography,City,Randallstown,Auto,7,2,1.0,0,0.0,28.6,0.0
+Geography,City,Silver Spring,Auto,7,1,0.5,0,0.0,14.3,0.0
 Geography,City,Gaithersburg,Auto,7,1,0.5,1,7.1,14.3,14.3
 Geography,City,Pasadena,Auto,7,0,0.0,0,0.0,0.0,0.0
-Geography,City,Colonial Heights,Auto,7,2,1.1,0,0.0,28.6,0.0
-Geography,City,Catonsville,Auto,7,2,1.1,0,0.0,28.6,0.0
-Geography,City,Severn,Auto,7,2,1.1,0,0.0,28.6,0.0
+Geography,City,Colonial Heights,Auto,7,2,1.0,0,0.0,28.6,0.0
+Geography,City,Severn,Auto,7,2,1.0,0,0.0,28.6,0.0
 Geography,City,Parkville,Auto,6,1,0.5,0,0.0,16.7,0.0
-Geography,City,Owings Mills,Auto,6,1,0.5,0,0.0,16.7,0.0
+Geography,City,Dundalk,Auto,6,1,0.5,0,0.0,16.7,0.0
 Geography,City,Springfield,Auto,6,1,0.5,0,0.0,16.7,0.0
 Geography,City,Newark,Auto,6,3,1.6,0,0.0,50.0,0.0
+Geography,City,Catonsville,Auto,6,2,1.0,0,0.0,33.3,0.0
 Geography,City,Bristol,Auto,6,0,0.0,0,0.0,0.0,0.0
 Geography,City,Annandale,Auto,6,1,0.5,0,0.0,16.7,0.0
 Geography,City,Arlington,Auto,6,1,0.5,0,0.0,16.7,0.0
-Geography,City,Dundalk,Auto,5,1,0.5,0,0.0,20.0,0.0
-Geography,City,Millsboro,Auto,5,0,0.0,0,0.0,0.0,0.0
-Geography,City,Suffolk,Auto,5,2,1.1,0,0.0,40.0,0.0
+Geography,City,Germantown,Auto,6,0,0.0,0,0.0,0.0,0.0
+Geography,City,Temple Hills,Auto,5,2,1.0,0,0.0,40.0,0.0
+Geography,City,Suffolk,Auto,5,2,1.0,0,0.0,40.0,0.0
+Geography,City,Owings Mills,Auto,5,1,0.5,0,0.0,20.0,0.0
 Geography,City,Smyrna,Auto,5,0,0.0,0,0.0,0.0,0.0
 Geography,City,Frederick,Auto,5,0,0.0,0,0.0,0.0,0.0
 Geography,City,Windsor Mill,Auto,5,1,0.5,0,0.0,20.0,0.0
 Geography,City,Gwynn Oak,Auto,4,1,0.5,0,0.0,25.0,0.0
-Geography,City,Fredericksburg,Auto,4,0,0.0,0,0.0,0.0,0.0
 Geography,City,Suitland,Auto,4,1,0.5,0,0.0,25.0,0.0
 Geography,City,Fairfax,Auto,4,0,0.0,0,0.0,0.0,0.0
-Geography,City,Randallstown,Auto,4,1,0.5,0,0.0,25.0,0.0
-Geography,City,Milford,Auto,4,1,0.5,0,0.0,25.0,0.0
+Geography,City,Middletown,Auto,4,1,0.5,0,0.0,25.0,0.0
 Geography,City,Mechanicsville,Auto,4,0,0.0,0,0.0,0.0,0.0
+Geography,City,North East,Auto,4,0,0.0,0,0.0,0.0,0.0
+Geography,City,Hyattsville,Auto,4,1,0.5,0,0.0,25.0,0.0
+Geography,City,Lewes,Auto,4,1,0.5,0,0.0,25.0,0.0
+Geography,City,Bel Air,Auto,4,0,0.0,0,0.0,0.0,0.0
 Geography,City,Centreville,Auto,4,0,0.0,0,0.0,0.0,0.0
 Geography,City,Hopewell,Auto,4,1,0.5,0,0.0,25.0,0.0
 Geography,City,Chesterfield,Auto,4,0,0.0,0,0.0,0.0,0.0
@@ -756,53 +787,55 @@ Geography,City,Herndon,Auto,4,1,0.5,0,0.0,25.0,0.0
 Geography,City,Vinton,Auto,4,1,0.5,0,0.0,25.0,0.0
 Geography,City,Cambridge,Auto,4,1,0.5,0,0.0,25.0,0.0
 Geography,City,District Heights,Auto,3,1,0.5,0,0.0,33.3,0.0
+Geography,City,Fredericksburg,Auto,3,0,0.0,0,0.0,0.0,0.0
+Geography,City,Milford,Auto,3,1,0.5,0,0.0,33.3,0.0
 Geography,City,Petersburg,Auto,3,1,0.5,0,0.0,33.3,0.0
-Geography,City,North East,Auto,3,0,0.0,0,0.0,0.0,0.0
-Geography,City,Silver Spring,Auto,3,1,0.5,0,0.0,33.3,0.0
-Geography,City,Wilmington,Auto,3,1,0.5,0,0.0,33.3,0.0
+Geography,City,Capitol Heights,Auto,3,1,0.5,0,0.0,33.3,0.0
 Geography,City,Marion,Auto,3,1,0.5,0,0.0,33.3,0.0
 Geography,City,Perry Hall,Auto,3,0,0.0,0,0.0,0.0,0.0
-Geography,City,Middletown,Auto,3,0,0.0,0,0.0,0.0,0.0
-Geography,City,Lewes,Auto,3,0,0.0,0,0.0,0.0,0.0
 Geography,City,Westminster,Auto,3,0,0.0,0,0.0,0.0,0.0
 Geography,City,Pikesville,Auto,3,1,0.5,0,0.0,33.3,0.0
 Geography,City,Falls Church,Auto,3,1,0.5,0,0.0,33.3,0.0
-Geography,City,Bel Air,Auto,3,0,0.0,0,0.0,0.0,0.0
-Geography,City,Abingdon,Auto,3,2,1.1,0,0.0,66.7,0.0
+Geography,City,Abingdon,Auto,3,2,1.0,0,0.0,66.7,0.0
 Geography,City,Louisa,Auto,3,0,0.0,0,0.0,0.0,0.0
 Geography,City,Coeburn,Auto,3,0,0.0,0,0.0,0.0,0.0
+Geography,City,Rosedale,Auto,3,1,0.5,0,0.0,33.3,0.0
 Geography,City,Max Meadows,Auto,3,0,0.0,0,0.0,0.0,0.0
 Geography,City,Woodlawn,Auto,3,1,0.5,0,0.0,33.3,0.0
-Geography,City,Germantown,Auto,3,0,0.0,0,0.0,0.0,0.0
 Geography,City,Ruther Glen,Auto,3,1,0.5,0,0.0,33.3,0.0
+Geography,City,Annapolis,Auto,3,1,0.5,0,0.0,33.3,0.0
 Geography,City,Ocean City,Auto,3,0,0.0,0,0.0,0.0,0.0
 Geography,City,Hillsville,Auto,3,0,0.0,0,0.0,0.0,0.0
 Geography,City,Chester,Auto,3,1,0.5,0,0.0,33.3,0.0
+Geography,City,Columbia,Auto,3,0,0.0,0,0.0,0.0,0.0
 Geography,City,Windsor,Auto,3,1,0.5,0,0.0,33.3,0.0
 Geography,City,Brandywine,Auto,2,1,0.5,0,0.0,50.0,0.0
+Geography,City,Laurel,Auto,2,0,0.0,0,0.0,0.0,0.0
+Geography,City,Seaford,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Madison Heights,Auto,2,0,0.0,0,0.0,0.0,0.0
+Geography,City,Wilmington,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,City,Martinsville,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,City,Gloucester,Auto,2,0,0.0,0,0.0,0.0,0.0
-Geography,City,Capitol Heights,Auto,2,0,0.0,0,0.0,0.0,0.0
-Geography,City,Odenton,Auto,2,0,0.0,0,0.0,0.0,0.0
-Geography,City,Laurel,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Glen Allen,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Stafford,Auto,2,0,0.0,0,0.0,0.0,0.0
+Geography,City,Towson,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Winchester,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Charlottesville,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Ashland,Auto,2,0,0.0,0,0.0,0.0,0.0
-Geography,City,Rosedale,Auto,2,1,0.5,0,0.0,50.0,0.0
-Geography,City,Princess Anne,Auto,2,2,1.1,0,0.0,100.0,0.0
+Geography,City,Essex,Auto,2,0,0.0,0,0.0,0.0,0.0
+Geography,City,Princess Anne,Auto,2,2,1.0,0,0.0,100.0,0.0
 Geography,City,Nottingham,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Galax,Auto,2,0,0.0,0,0.0,0.0,0.0
+Geography,City,Staunton,Auto,2,1,0.5,0,0.0,50.0,0.0
+Geography,City,Havre De Grace,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Sykesville,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,City,Lanham,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,City,Pembroke,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,City,Berlin,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Spotsylvania,Auto,2,0,0.0,0,0.0,0.0,0.0
-Geography,City,Essex,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Emporia,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,South Boston,Auto,2,0,0.0,0,0.0,0.0,0.0
+Geography,City,Greenbelt,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Locust Grove,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,City,La Plata,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Harrisonburg,Auto,2,1,0.5,0,0.0,50.0,0.0
@@ -813,33 +846,30 @@ Geography,City,Halifax,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Crimora,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Warrenton,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,City,Hurlock,Auto,2,0,0.0,0,0.0,0.0,0.0
-Geography,City,Annapolis,Auto,2,1,0.5,0,0.0,50.0,0.0
+Geography,City,Delmar,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,City,Goochland,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Dublin,Auto,2,0,0.0,0,0.0,0.0,0.0
+Geography,City,Cheltenham,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Clintwood,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Fort Defiance,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Waynesboro,Auto,2,1,0.5,0,0.0,50.0,0.0
-Geography,City,Montross,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Lusby,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Forest,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,City,Cross Junction,Auto,2,0,0.0,0,0.0,0.0,0.0
-Geography,City,Columbia,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Ruthville,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Historic New Castle,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,City,Burke,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,City,Carrollton,Auto,2,1,0.5,1,7.1,50.0,50.0
+Geography,City,Newcastle,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Verona,Auto,2,0,0.0,0,0.0,0.0,0.0
-Geography,City,Timberville,Auto,2,0,0.0,0,0.0,0.0,0.0
-Geography,City,Hyattsville,Auto,1,0,0.0,0,0.0,0.0,0.0
+Geography,City,Odenton,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Warsaw,Auto,1,1,0.5,0,0.0,100.0,0.0
 Geography,City,Colonial Beach,Auto,1,1,0.5,1,7.1,100.0,100.0
 Geography,City,Covington,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Midlothian,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Stephens City,Auto,1,0,0.0,0,0.0,0.0,0.0
-Geography,City,Havre De Grace,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Charles City,Auto,1,1,0.5,0,0.0,100.0,0.0
 Geography,City,Evington,Auto,1,1,0.5,0,0.0,100.0,0.0
-Geography,City,Towson,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Prince George,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Sterling,Auto,1,1,0.5,0,0.0,100.0,0.0
 Geography,City,Selbyville,Auto,1,0,0.0,0,0.0,0.0,0.0
@@ -856,6 +886,7 @@ Geography,City,Chatham,Auto,1,1,0.5,0,0.0,100.0,0.0
 Geography,City,Honaker,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,King George,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Blacksburg,Auto,1,0,0.0,0,0.0,0.0,0.0
+Geography,City,Reisterstown,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Wytheville,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Halethorpe,Auto,1,1,0.5,0,0.0,100.0,0.0
 Geography,City,Lutherville,Auto,1,1,0.5,0,0.0,100.0,0.0
@@ -864,6 +895,7 @@ Geography,City,Queenstown,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Edinburg,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Denton,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,North Chesterfield,Auto,1,1,0.5,0,0.0,100.0,0.0
+Geography,City,Montross,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Heathsville,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Mc Lean,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Danville,Auto,1,0,0.0,0,0.0,0.0,0.0
@@ -871,6 +903,7 @@ Geography,City,Chestertown,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Keysville,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Big Stone Gap,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Bracey,Auto,1,1,0.5,0,0.0,100.0,0.0
+Geography,City,Timberville,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Bumpass,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Triangle,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Dunkirk,Auto,1,0,0.0,0,0.0,0.0,0.0
@@ -888,7 +921,6 @@ Geography,City,North Dinwiddie,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Sharptown,Auto,1,1,0.5,1,7.1,100.0,100.0
 Geography,City,Johnstown,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Lochearn,Auto,1,1,0.5,0,0.0,100.0,0.0
-Geography,City,Ocean View,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Quinton,Auto,1,1,0.5,0,0.0,100.0,0.0
 Geography,City,Hallwood,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Gambrills,Auto,1,0,0.0,0,0.0,0.0,0.0
@@ -900,18 +932,18 @@ Geography,City,Landover,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Camp Springs,Auto,1,1,0.5,0,0.0,100.0,0.0
 Geography,City,Raphine,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Cape Charles,Auto,1,0,0.0,0,0.0,0.0,0.0
-Geography,City,Greenbelt,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Nanticoke,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Salisbry,Auto,1,0,0.0,0,0.0,0.0,0.0
-Geography,City,Cheltenham,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Federalsburg,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Pounding Mill,Auto,1,0,0.0,0,0.0,0.0,0.0
+Geography,City,Bassett,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Schuyler,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Cobbs Creek,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Forest Heights,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Memphis,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Poquoson,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Dale City,Auto,1,0,0.0,0,0.0,0.0,0.0
+Geography,City,College Park,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Newsoms,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Easton,Auto,1,1,0.5,0,0.0,100.0,0.0
 Geography,City,Snow Hill,Auto,1,0,0.0,0,0.0,0.0,0.0
@@ -928,7 +960,6 @@ Geography,City,Parksley,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Ocean Pines,Auto,1,1,0.5,0,0.0,100.0,0.0
 Geography,City,Arbutus,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Marshall,Auto,1,0,0.0,0,0.0,0.0,0.0
-Geography,City,Delmar,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Clarksville,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Severna Park,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Dumfries,Auto,1,1,0.5,0,0.0,100.0,0.0
@@ -969,7 +1000,6 @@ Geography,City,Hayes,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Melrose,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Fruitland,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Brightwood Va.,Auto,1,0,0.0,0,0.0,0.0,0.0
-Geography,City,Newcastle,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Duffield,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Las Vegas,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Spout Spring,Auto,1,0,0.0,0,0.0,0.0,0.0
@@ -989,13 +1019,10 @@ Geography,City,Clover,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,La Crosse,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Horntown,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Goodview,Auto,1,0,0.0,0,0.0,0.0,0.0
-Geography,City,Seaford,Auto,0,0,0.0,0,0.0,,
-Geography,City,Staunton,Auto,0,1,0.5,0,0.0,,
 Geography,City,Bealeton,Auto,0,0,0.0,0,0.0,,
 Geography,City,Rocky Mount,Auto,0,0,0.0,0,0.0,,
 Geography,City,Spotsylvania Courthouse,Auto,0,0,0.0,0,0.0,,
 Geography,City,Front Royal,Auto,0,0,0.0,0,0.0,,
-Geography,City,Reisterstown,Auto,0,0,0.0,0,0.0,,
 Geography,City,Appomattox,Auto,0,0,0.0,0,0.0,,
 Geography,City,Bedford,Auto,0,0,0.0,0,0.0,,
 Geography,City,Leesburg,Auto,0,0,0.0,0,0.0,,
@@ -1005,15 +1032,21 @@ Geography,City,Yorktown,Auto,0,0,0.0,0,0.0,,
 Geography,City,Gainesville,Auto,0,0,0.0,0,0.0,,
 Geography,City,McLean,Auto,0,0,0.0,0,0.0,,
 Geography,City,Lincolnia,Auto,0,0,0.0,0,0.0,,
+Geography,City,Ocean View,Auto,0,0,0.0,0,0.0,,
+Geography,City,Montgomery Village,Auto,0,0,0.0,0,0.0,,
+Geography,City,Saint Charles,Auto,0,0,0.0,0,0.0,,
+Geography,City,Trappe,Auto,0,0,0.0,0,0.0,,
 Geography,City,Draper,Auto,0,0,0.0,0,0.0,,
 Geography,City,Nathalie,Auto,0,0,0.0,0,0.0,,
 Geography,City,Kenbridge,Auto,0,0,0.0,0,0.0,,
 Geography,City,Free Union,Auto,0,0,0.0,0,0.0,,
 Geography,City,Doswell,Auto,0,0,0.0,0,0.0,,
 Geography,City,Troutville,Auto,0,0,0.0,0,0.0,,
+Geography,City,Ellicott City,Auto,0,0,0.0,0,0.0,,
 Geography,City,Oakland,Auto,0,0,0.0,0,0.0,,
-Geography,City,Bassett,Auto,0,0,0.0,0,0.0,,
+Geography,City,Brunswick,Auto,0,0,0.0,0,0.0,,
 Geography,City,Ruckersville,Auto,0,0,0.0,0,0.0,,
+Geography,City,Bel Alton,Auto,0,1,0.5,0,0.0,,
 Geography,City,Farmville,Auto,0,0,0.0,0,0.0,,
 Geography,City,Salem,Auto,0,1,0.5,0,0.0,,
 Geography,City,Bluefield,Auto,0,0,0.0,0,0.0,,
@@ -1024,7 +1057,9 @@ Geography,City,Eldersburg,Auto,0,0,0.0,0,0.0,,
 Geography,City,Rockville,Auto,0,0,0.0,0,0.0,,
 Geography,City,Providence Forge,Auto,0,0,0.0,0,0.0,,
 Geography,City,Monkton,Auto,0,0,0.0,0,0.0,,
+Geography,City,Greensboro,Auto,0,0,0.0,0,0.0,,
 Geography,City,N Chesterfield,Auto,0,0,0.0,0,0.0,,
+Geography,City,Churchton,Auto,0,0,0.0,0,0.0,,
 Geography,City,Fincastle,Auto,0,0,0.0,0,0.0,,
 Geography,City,Woodstock,Auto,0,0,0.0,0,0.0,,
 Geography,City,Lennig,Auto,0,0,0.0,0,0.0,,
@@ -1044,77 +1079,77 @@ Geography,City,New Church,Auto,0,0,0.0,0,0.0,,
 Geography,City,Whiteford,Auto,0,0,0.0,0,0.0,,
 Geography,City,Afton,Auto,0,0,0.0,0,0.0,,
 Geography,City,Not tied to a city,Auto,49,0,0.0,0,0.0,0.0,0.0
-Geography,City,Baltimore,Home,114,25,20.3,4,80.0,21.9,3.5
+Geography,City,Baltimore,Home,121,25,19.5,4,80.0,20.7,3.3
+Geography,City,New Castle,Home,26,9,7.0,0,0.0,34.6,0.0
 Geography,City,Newport News,Home,23,1,0.8,0,0.0,4.3,0.0
-Geography,City,New Castle,Home,22,8,6.5,0,0.0,36.4,0.0
-Geography,City,Newark,Home,20,3,2.4,0,0.0,15.0,0.0
-Geography,City,Dover,Home,19,2,1.6,0,0.0,10.5,0.0
-Geography,City,Fort Washington,Home,19,6,4.9,0,0.0,31.6,0.0
+Geography,City,Dover,Home,21,3,2.3,0,0.0,14.3,0.0
+Geography,City,Newark,Home,21,3,2.3,0,0.0,14.3,0.0
+Geography,City,Fort Washington,Home,19,6,4.7,0,0.0,31.6,0.0
 Geography,City,Hagerstown,Home,18,1,0.8,0,0.0,5.6,0.0
-Geography,City,Wilmington,Home,18,3,2.4,0,0.0,16.7,0.0
-Geography,City,Virginia Beach,Home,16,3,2.4,0,0.0,18.8,0.0
-Geography,City,Hampton,Home,13,2,1.6,0,0.0,15.4,0.0
-Geography,City,Glen Burnie,Home,12,3,2.4,0,0.0,25.0,0.0
+Geography,City,Virginia Beach,Home,16,3,2.3,0,0.0,18.8,0.0
+Geography,City,Middletown,Home,14,2,1.6,0,0.0,14.3,0.0
+Geography,City,Wilmington,Home,12,3,2.3,0,0.0,25.0,0.0
+Geography,City,Glen Burnie,Home,12,3,2.3,0,0.0,25.0,0.0
 Geography,City,Clinton,Home,12,2,1.6,1,20.0,16.7,8.3
-Geography,City,Middletown,Home,12,2,1.6,0,0.0,16.7,0.0
-Geography,City,Salisbury,Home,11,4,3.3,0,0.0,36.4,0.0
+Geography,City,Salisbury,Home,11,4,3.1,0,0.0,36.4,0.0
+Geography,City,Smyrna,Home,11,4,3.1,0,0.0,36.4,0.0
+Geography,City,Lewes,Home,11,3,2.3,0,0.0,27.3,0.0
 Geography,City,Woodbridge,Home,11,0,0.0,0,0.0,0.0,0.0
 Geography,City,Parkville,Home,11,2,1.6,0,0.0,18.2,0.0
-Geography,City,Smyrna,Home,10,4,3.3,0,0.0,40.0,0.0
-Geography,City,Gwynn Oak,Home,10,0,0.0,0,0.0,0.0,0.0
-Geography,City,Pasadena,Home,10,1,0.8,0,0.0,10.0,0.0
-Geography,City,Dundalk,Home,9,3,2.4,0,0.0,33.3,0.0
-Geography,City,Frederick,Home,9,2,1.6,0,0.0,22.2,0.0
-Geography,City,Temple Hills,Home,9,1,0.8,0,0.0,11.1,0.0
+Geography,City,Gwynn Oak,Home,11,0,0.0,0,0.0,0.0,0.0
+Geography,City,Pasadena,Home,11,1,0.8,0,0.0,9.1,0.0
+Geography,City,Hampton,Home,10,2,1.6,0,0.0,20.0,0.0
+Geography,City,Frederick,Home,10,2,1.6,0,0.0,20.0,0.0
+Geography,City,Temple Hills,Home,10,1,0.8,0,0.0,10.0,0.0
+Geography,City,Dundalk,Home,9,3,2.3,0,0.0,33.3,0.0
 Geography,City,Cambridge,Home,9,0,0.0,0,0.0,0.0,0.0
 Geography,City,Randallstown,Home,8,1,0.8,0,0.0,12.5,0.0
 Geography,City,Nottingham,Home,8,1,0.8,0,0.0,12.5,0.0
 Geography,City,Capitol Heights,Home,7,0,0.0,0,0.0,0.0,0.0
 Geography,City,Abingdon,Home,7,0,0.0,0,0.0,0.0,0.0
 Geography,City,Windsor Mill,Home,7,2,1.6,0,0.0,28.6,0.0
+Geography,City,Millsboro,Home,7,1,0.8,0,0.0,14.3,0.0
 Geography,City,Middle River,Home,6,1,0.8,0,0.0,16.7,0.0
-Geography,City,Lewes,Home,6,2,1.6,0,0.0,33.3,0.0
 Geography,City,Gaithersburg,Home,6,0,0.0,0,0.0,0.0,0.0
+Geography,City,Upper Marlboro,Home,6,2,1.6,0,0.0,33.3,0.0
+Geography,City,Havre De Grace,Home,6,1,0.8,0,0.0,16.7,0.0
 Geography,City,Milton,Home,6,0,0.0,0,0.0,0.0,0.0
-Geography,City,Upper Marlboro,Home,5,1,0.8,0,0.0,20.0,0.0
+Geography,City,Laurel,Home,6,0,0.0,0,0.0,0.0,0.0
+Geography,City,Ocean View,Home,6,0,0.0,0,0.0,0.0,0.0
 Geography,City,Rosedale,Home,5,2,1.6,0,0.0,40.0,0.0
+Geography,City,Seaford,Home,5,0,0.0,0,0.0,0.0,0.0
 Geography,City,Richmond,Home,5,1,0.8,0,0.0,20.0,0.0
-Geography,City,Columbia,Home,5,3,2.4,0,0.0,60.0,0.0
+Geography,City,Columbia,Home,5,3,2.3,0,0.0,60.0,0.0
+Geography,City,Bel Air,Home,5,2,1.6,0,0.0,40.0,0.0
 Geography,City,Alexandria,Home,5,0,0.0,0,0.0,0.0,0.0
 Geography,City,Oxon Hill,Home,5,1,0.8,0,0.0,20.0,0.0
-Geography,City,Millsboro,Home,5,1,0.8,0,0.0,20.0,0.0
 Geography,City,Ocean Pines,Home,5,0,0.0,0,0.0,0.0,0.0
 Geography,City,Fredericksburg,Home,5,0,0.0,0,0.0,0.0,0.0
 Geography,City,Westminster,Home,4,0,0.0,0,0.0,0.0,0.0
 Geography,City,Silver Spring,Home,4,0,0.0,0,0.0,0.0,0.0
 Geography,City,Severn,Home,4,0,0.0,0,0.0,0.0,0.0
-Geography,City,Seaford,Home,4,0,0.0,0,0.0,0.0,0.0
-Geography,City,Havre De Grace,Home,4,1,0.8,0,0.0,25.0,0.0
-Geography,City,Catonsville,Home,4,1,0.8,0,0.0,25.0,0.0
 Geography,City,Milford,Home,4,0,0.0,0,0.0,0.0,0.0
+Geography,City,Waldorf,Home,4,0,0.0,0,0.0,0.0,0.0
+Geography,City,Catonsville,Home,4,1,0.8,0,0.0,25.0,0.0
 Geography,City,Portsmouth,Home,4,0,0.0,0,0.0,0.0,0.0
-Geography,City,Bowie,Home,4,0,0.0,0,0.0,0.0,0.0
+Geography,City,Bowie,Home,4,1,0.8,0,0.0,25.0,0.0
 Geography,City,Felton,Home,4,2,1.6,0,0.0,50.0,0.0
 Geography,City,Rehoboth Beach,Home,4,1,0.8,0,0.0,25.0,0.0
-Geography,City,Ocean View,Home,4,0,0.0,0,0.0,0.0,0.0
 Geography,City,Odenton,Home,4,0,0.0,0,0.0,0.0,0.0
 Geography,City,Germantown,Home,4,0,0.0,0,0.0,0.0,0.0
 Geography,City,Berlin,Home,4,0,0.0,0,0.0,0.0,0.0
 Geography,City,Chesapeake,Home,4,0,0.0,0,0.0,0.0,0.0
 Geography,City,Hyattsville,Home,3,0,0.0,0,0.0,0.0,0.0
-Geography,City,Laurel,Home,3,0,0.0,0,0.0,0.0,0.0
 Geography,City,Elkton,Home,3,0,0.0,0,0.0,0.0,0.0
 Geography,City,Norfolk,Home,3,0,0.0,0,0.0,0.0,0.0
-Geography,City,Bel Air,Home,3,2,1.6,0,0.0,66.7,0.0
 Geography,City,Delmar,Home,3,0,0.0,0,0.0,0.0,0.0
 Geography,City,Georgetown,Home,3,1,0.8,0,0.0,33.3,0.0
 Geography,City,Aberdeen,Home,3,0,0.0,0,0.0,0.0,0.0
 Geography,City,Annandale,Home,3,1,0.8,0,0.0,33.3,0.0
 Geography,City,Hillcrest Heights,Home,3,0,0.0,0,0.0,0.0,0.0
 Geography,City,District Heights,Home,2,1,0.8,0,0.0,50.0,0.0
-Geography,City,Ocean City,Home,2,3,2.4,0,0.0,,0.0
+Geography,City,Ocean City,Home,2,3,2.3,0,0.0,,0.0
 Geography,City,Essex,Home,2,0,0.0,0,0.0,0.0,0.0
-Geography,City,Waldorf,Home,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Milford Mill,Home,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Dagsboro,Home,2,1,0.8,0,0.0,50.0,0.0
 Geography,City,Pikesville,Home,2,0,0.0,0,0.0,0.0,0.0
@@ -1132,6 +1167,7 @@ Geography,City,Largo,Home,2,2,1.6,0,0.0,100.0,0.0
 Geography,City,Princess Anne,Home,2,1,0.8,0,0.0,50.0,0.0
 Geography,City,Martinsville,Home,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Federalsburg,Home,2,0,0.0,0,0.0,0.0,0.0
+Geography,City,Reisterstown,Home,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Preston,Home,2,1,0.8,0,0.0,50.0,0.0
 Geography,City,Bridgeville,Home,2,0,0.0,0,0.0,0.0,0.0
 Geography,City,Hockessin,Home,2,0,0.0,0,0.0,0.0,0.0
@@ -1176,6 +1212,7 @@ Geography,City,Greensboro,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Tuckahoe,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Baltimore City,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,West Augusta,Home,1,0,0.0,0,0.0,0.0,0.0
+Geography,City,Snow Hill,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Oxonhill,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Bellefonte,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Christiana,Home,1,0,0.0,0,0.0,0.0,0.0
@@ -1191,7 +1228,6 @@ Geography,City,Darnestown,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Spencer,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Clarksburg,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Colonial Beach,Home,1,0,0.0,0,0.0,0.0,0.0
-Geography,City,Reisterstown,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Buchanan,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Bristol,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Winchester,Home,1,1,0.8,0,0.0,100.0,0.0
@@ -1247,6 +1283,7 @@ Geography,City,Orange,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Jarratt,Home,1,1,0.8,0,0.0,100.0,0.0
 Geography,City,Marion Station,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Showell,Home,1,0,0.0,0,0.0,0.0,0.0
+Geography,City,Crisfield,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Balto,Home,1,0,0.0,0,0.0,0.0,0.0
 Geography,City,Beltsville,Home,0,0,0.0,0,0.0,,
 Geography,City,Harrington,Home,0,0,0.0,0,0.0,,
@@ -1256,6 +1293,7 @@ Geography,City,North East,Home,0,0,0.0,0,0.0,,
 Geography,City,Landover Hills,Home,0,0,0.0,0,0.0,,
 Geography,City,Potomac,Home,0,0,0.0,0,0.0,,
 Geography,City,Eden,Home,0,0,0.0,0,0.0,,
+Geography,City,Hanover,Home,0,0,0.0,0,0.0,,
 Geography,City,Hartfield,Home,0,0,0.0,0,0.0,,
 Geography,City,Middlebrook,Home,0,0,0.0,0,0.0,,
 Geography,City,Rosaryville,Home,0,0,0.0,0,0.0,,
@@ -1270,6 +1308,7 @@ Geography,City,Baltimore Highlands,Home,0,0,0.0,0,0.0,,
 Geography,City,Austinville,Home,0,0,0.0,0,0.0,,
 Geography,City,North Tazewell,Home,0,0,0.0,0,0.0,,
 Geography,City,Suffolk,Home,0,0,0.0,0,0.0,,
+Geography,City,Montgomery Village,Home,0,0,0.0,0,0.0,,
 Geography,City,Fallston,Home,0,0,0.0,0,0.0,,
 Geography,City,Hebron,Home,0,0,0.0,0,0.0,,
 Geography,City,Elsmere,Home,0,0,0.0,0,0.0,,
@@ -1278,51 +1317,53 @@ Geography,City,N Chesterfield,Home,0,0,0.0,0,0.0,,
 Geography,City,Marion,Home,0,0,0.0,0,0.0,,
 Geography,City,Deal Island,Home,0,0,0.0,0,0.0,,
 Geography,City,Mineral,Home,0,0,0.0,0,0.0,,
-Geography,City,Not tied to a city,Home,15,0,0.0,0,0.0,0.0,0.0
-Geography,County,Prince George's,Auto,82,15,8.2,0,0.0,18.3,0.0
-Geography,County,Baltimore City,Auto,80,19,10.4,2,14.3,23.8,2.5
-Geography,County,Baltimore,Auto,78,18,9.8,0,0.0,23.1,0.0
-Geography,County,Anne Arundel,Auto,40,6,3.3,1,7.1,15.0,2.5
-Geography,County,New Castle,Auto,40,12,6.6,0,0.0,30.0,0.0
-Geography,County,Fairfax,Auto,36,8,4.4,0,0.0,22.2,0.0
-Geography,County,Virginia Beach City,Auto,31,8,4.4,2,14.3,25.8,6.5
-Geography,County,Prince William,Auto,29,9,4.9,1,7.1,31.0,3.4
-Geography,County,Norfolk City,Auto,26,4,2.2,0,0.0,15.4,0.0
-Geography,County,Washington,Auto,22,7,3.8,1,7.1,31.8,4.5
-Geography,County,Henrico,Auto,21,2,1.1,0,0.0,9.5,0.0
+Geography,City,"Bethesda, Md",Home,0,0,0.0,0,0.0,,
+Geography,City,Royal Oak,Home,0,0,0.0,0,0.0,,
+Geography,City,Not tied to a city,Home,17,0,0.0,0,0.0,0.0,0.0
+Geography,County,Prince George's,Auto,88,17,8.8,0,0.0,19.3,0.0
+Geography,County,Baltimore City,Auto,83,21,10.9,2,14.3,25.3,2.4
+Geography,County,Baltimore,Auto,82,19,9.8,0,0.0,23.2,0.0
+Geography,County,New Castle,Auto,45,13,6.7,0,0.0,28.9,0.0
+Geography,County,Anne Arundel,Auto,41,6,3.1,1,7.1,14.6,2.4
+Geography,County,Fairfax,Auto,36,8,4.1,0,0.0,22.2,0.0
+Geography,County,Virginia Beach City,Auto,31,8,4.1,2,14.3,25.8,6.5
+Geography,County,Prince William,Auto,29,9,4.7,1,7.1,31.0,3.4
+Geography,County,Norfolk City,Auto,26,4,2.1,0,0.0,15.4,0.0
+Geography,County,Sussex,Auto,24,4,2.1,0,0.0,16.7,0.0
+Geography,County,Montgomery,Auto,23,2,1.0,1,7.1,8.7,4.3
+Geography,County,Washington,Auto,22,7,3.6,1,7.1,31.8,4.5
+Geography,County,Henrico,Auto,21,2,1.0,0,0.0,9.5,0.0
 Geography,County,Chesapeake City,Auto,20,0,0.0,0,0.0,0.0,0.0
 Geography,County,Richmond City,Auto,19,3,1.6,1,7.1,15.8,5.3
-Geography,County,Sussex,Auto,18,1,0.5,0,0.0,5.6,0.0
-Geography,County,Newport News City,Auto,18,4,2.2,1,7.1,22.2,5.6
+Geography,County,Kent,Auto,19,2,1.0,0,0.0,10.5,0.0
+Geography,County,Newport News City,Auto,18,4,2.1,1,7.1,22.2,5.6
 Geography,County,Hampton City,Auto,18,3,1.6,0,0.0,16.7,0.0
-Geography,County,Wicomico,Auto,18,2,1.1,1,7.1,11.1,5.6
-Geography,County,Kent,Auto,17,2,1.1,0,0.0,11.8,0.0
-Geography,County,Chesterfield,Auto,16,7,3.8,1,7.1,43.8,6.2
-Geography,County,Montgomery,Auto,16,2,1.1,1,7.1,12.5,6.2
-Geography,County,Charles,Auto,13,1,0.5,0,0.0,7.7,0.0
+Geography,County,Wicomico,Auto,18,2,1.0,1,7.1,11.1,5.6
+Geography,County,Chesterfield,Auto,16,7,3.6,1,7.1,43.8,6.2
+Geography,County,Charles,Auto,14,2,1.0,0,0.0,14.3,0.0
 Geography,County,Loudoun,Auto,12,3,1.6,0,0.0,25.0,0.0
 Geography,County,Cecil,Auto,12,0,0.0,0,0.0,0.0,0.0
-Geography,County,Roanoke City,Auto,11,1,0.5,0,0.0,9.1,0.0
 Geography,County,Frederick,Auto,11,0,0.0,0,0.0,0.0,0.0
+Geography,County,Roanoke City,Auto,11,1,0.5,0,0.0,9.1,0.0
 Geography,County,Carroll,Auto,9,1,0.5,0,0.0,11.1,0.0
 Geography,County,Portsmouth City,Auto,9,3,1.6,0,0.0,33.3,0.0
 Geography,County,Lynchburg City,Auto,9,0,0.0,0,0.0,0.0,0.0
-Geography,County,Roanoke,Auto,9,2,1.1,0,0.0,22.2,0.0
+Geography,County,Roanoke,Auto,9,2,1.0,0,0.0,22.2,0.0
 Geography,County,Hanover,Auto,8,0,0.0,0,0.0,0.0,0.0
-Geography,County,Worcester,Auto,8,2,1.1,0,0.0,25.0,0.0
+Geography,County,Harford,Auto,8,1,0.5,0,0.0,12.5,0.0
+Geography,County,Worcester,Auto,8,2,1.0,0,0.0,25.0,0.0
 Geography,County,Augusta,Auto,8,0,0.0,0,0.0,0.0,0.0
-Geography,County,Harford,Auto,7,1,0.5,0,0.0,14.3,0.0
-Geography,County,Colonial Heights City,Auto,7,2,1.1,0,0.0,28.6,0.0
-Geography,County,Dorchester,Auto,7,2,1.1,0,0.0,28.6,0.0
+Geography,County,Colonial Heights City,Auto,7,2,1.0,0,0.0,28.6,0.0
+Geography,County,Dorchester,Auto,7,2,1.0,0,0.0,28.6,0.0
 Geography,County,Halifax,Auto,6,1,0.5,0,0.0,16.7,0.0
 Geography,County,Alexandria City,Auto,6,1,0.5,0,0.0,16.7,0.0
 Geography,County,Arlington,Auto,6,1,0.5,0,0.0,16.7,0.0
-Geography,County,Isle of Wight,Auto,6,2,1.1,1,7.1,33.3,16.7
+Geography,County,Isle of Wight,Auto,6,2,1.0,1,7.1,33.3,16.7
 Geography,County,Spotsylvania,Auto,5,0,0.0,0,0.0,0.0,0.0
-Geography,County,Suffolk City,Auto,5,2,1.1,0,0.0,40.0,0.0
-Geography,County,Petersburg City,Auto,5,2,1.1,0,0.0,40.0,0.0
-Geography,County,Accomack,Auto,5,1,0.5,0,0.0,20.0,0.0
+Geography,County,Suffolk City,Auto,5,2,1.0,0,0.0,40.0,0.0
+Geography,County,Petersburg City,Auto,5,2,1.0,0,0.0,40.0,0.0
 Geography,County,Caroline,Auto,5,1,0.5,0,0.0,20.0,0.0
+Geography,County,Accomack,Auto,5,1,0.5,0,0.0,20.0,0.0
 Geography,County,Wise,Auto,4,0,0.0,0,0.0,0.0,0.0
 Geography,County,Tazewell,Auto,4,0,0.0,0,0.0,0.0,0.0
 Geography,County,Bedford,Auto,4,1,0.5,0,0.0,25.0,0.0
@@ -1342,6 +1383,7 @@ Geography,County,Prince George,Auto,3,1,0.5,0,0.0,33.3,0.0
 Geography,County,Charles City,Auto,3,1,0.5,0,0.0,33.3,0.0
 Geography,County,Martinsville City,Auto,3,1,0.5,0,0.0,33.3,0.0
 Geography,County,Mecklenburg,Auto,3,1,0.5,0,0.0,33.3,0.0
+Geography,County,Howard,Auto,3,0,0.0,0,0.0,0.0,0.0
 Geography,County,James City,Auto,3,0,0.0,0,0.0,0.0,0.0
 Geography,County,Manassas City,Auto,3,0,0.0,0,0.0,0.0,0.0
 Geography,County,Calvert,Auto,3,0,0.0,0,0.0,0.0,0.0
@@ -1356,7 +1398,7 @@ Geography,County,Campbell,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,County,Henry,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,County,Shenandoah,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,County,Queen Anne's,Auto,2,0,0.0,0,0.0,0.0,0.0
-Geography,County,Somerset,Auto,2,2,1.1,0,0.0,100.0,0.0
+Geography,County,Somerset,Auto,2,2,1.0,0,0.0,100.0,0.0
 Geography,County,Galax City,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,County,Staunton City,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,County,Floyd,Auto,2,0,0.0,0,0.0,0.0,0.0
@@ -1368,7 +1410,6 @@ Geography,County,Northampton,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,County,Salem,Auto,2,1,0.5,0,0.0,50.0,0.0
 Geography,County,King William,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,County,Fairfax City,Auto,2,0,0.0,0,0.0,0.0,0.0
-Geography,County,Howard,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,County,Scott,Auto,2,0,0.0,0,0.0,0.0,0.0
 Geography,County,Richmond,Auto,1,1,0.5,0,0.0,100.0,0.0
 Geography,County,Covington City,Auto,1,0,0.0,0,0.0,0.0,0.0
@@ -1376,6 +1417,7 @@ Geography,County,Botetourt,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,County,Warren,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,County,Appomattox,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,County,St. Mary's,Auto,1,0,0.0,0,0.0,0.0,0.0
+Geography,County,Talbot,Auto,1,1,0.5,0,0.0,100.0,0.0
 Geography,County,New Kent,Auto,1,1,0.5,0,0.0,100.0,0.0
 Geography,County,King George,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,County,Southampton,Auto,1,0,0.0,0,0.0,0.0,0.0
@@ -1390,7 +1432,6 @@ Geography,County,Essex,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,County,Rockbridge,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,County,Mathews,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,County,Poquoson City,Auto,1,0,0.0,0,0.0,0.0,0.0
-Geography,County,Talbot,Auto,1,1,0.5,0,0.0,100.0,0.0
 Geography,County,Bland,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,County,Waynesboro City,Auto,1,0,0.0,0,0.0,0.0,0.0
 Geography,County,Buchanan,Auto,1,0,0.0,0,0.0,0.0,0.0
@@ -1406,37 +1447,37 @@ Geography,County,Garrett,Auto,0,0,0.0,0,0.0,,
 Geography,County,Fredericksburg City,Auto,0,0,0.0,0,0.0,,
 Geography,County,Greene,Auto,0,0,0.0,0,0.0,,
 Geography,County,Prince Edward,Auto,0,0,0.0,0,0.0,,
-Geography,County,Baltimore City,Home,113,25,20.3,4,80.0,22.1,3.5
-Geography,County,Baltimore,Home,90,15,12.2,0,0.0,16.7,0.0
-Geography,County,Prince George's,Home,85,15,12.2,1,20.0,17.6,1.2
-Geography,County,New Castle,Home,81,16,13.0,0,0.0,19.8,0.0
-Geography,County,Sussex,Home,54,8,6.5,0,0.0,14.8,0.0
-Geography,County,Kent,Home,45,8,6.5,0,0.0,17.8,0.0
-Geography,County,Anne Arundel,Home,37,4,3.3,0,0.0,10.8,0.0
+Geography,County,Baltimore City,Home,118,25,19.5,4,80.0,21.2,3.4
+Geography,County,Baltimore,Home,91,15,11.7,0,0.0,16.5,0.0
+Geography,County,New Castle,Home,88,17,13.3,0,0.0,19.3,0.0
+Geography,County,Prince George's,Home,87,17,13.3,1,20.0,19.5,1.1
+Geography,County,Sussex,Home,63,9,7.0,0,0.0,14.3,0.0
+Geography,County,Kent,Home,48,9,7.0,0,0.0,18.8,0.0
+Geography,County,Anne Arundel,Home,38,4,3.1,0,0.0,10.5,0.0
 Geography,County,Newport News City,Home,26,1,0.8,0,0.0,3.8,0.0
+Geography,County,Harford,Home,23,3,2.3,0,0.0,13.0,0.0
+Geography,County,Montgomery,Home,20,0,0.0,0,0.0,0.0,0.0
 Geography,County,Washington,Home,20,1,0.8,0,0.0,5.0,0.0
-Geography,County,Harford,Home,19,3,2.4,0,0.0,15.8,0.0
-Geography,County,Montgomery,Home,19,0,0.0,0,0.0,0.0,0.0
-Geography,County,Virginia Beach City,Home,17,3,2.4,0,0.0,17.6,0.0
-Geography,County,Wicomico,Home,16,4,3.3,0,0.0,25.0,0.0
+Geography,County,Virginia Beach City,Home,17,3,2.3,0,0.0,17.6,0.0
+Geography,County,Wicomico,Home,16,4,3.1,0,0.0,25.0,0.0
+Geography,County,Worcester,Home,14,3,2.3,0,0.0,21.4,0.0
 Geography,County,Prince William,Home,14,0,0.0,0,0.0,0.0,0.0
 Geography,County,Hampton City,Home,13,2,1.6,0,0.0,15.4,0.0
-Geography,County,Worcester,Home,13,3,2.4,0,0.0,23.1,0.0
-Geography,County,Frederick,Home,12,3,2.4,0,0.0,25.0,0.0
+Geography,County,Frederick,Home,13,3,2.3,0,0.0,23.1,0.0
 Geography,County,Dorchester,Home,11,0,0.0,0,0.0,0.0,0.0
 Geography,County,Fairfax,Home,9,1,0.8,0,0.0,11.1,0.0
 Geography,County,Caroline,Home,8,1,0.8,0,0.0,12.5,0.0
 Geography,County,Carroll,Home,7,0,0.0,0,0.0,0.0,0.0
 Geography,County,Spotsylvania,Home,7,2,1.6,0,0.0,28.6,0.0
-Geography,County,Howard,Home,5,3,2.4,0,0.0,60.0,0.0
+Geography,County,Charles,Home,5,0,0.0,0,0.0,0.0,0.0
+Geography,County,Howard,Home,5,3,2.3,0,0.0,60.0,0.0
 Geography,County,Cecil,Home,4,0,0.0,0,0.0,0.0,0.0
 Geography,County,Chesterfield,Home,4,0,0.0,0,0.0,0.0,0.0
-Geography,County,Charles,Home,4,0,0.0,0,0.0,0.0,0.0
 Geography,County,Portsmouth City,Home,4,0,0.0,0,0.0,0.0,0.0
+Geography,County,Somerset,Home,4,1,0.8,0,0.0,25.0,0.0
 Geography,County,Chesapeake City,Home,4,0,0.0,0,0.0,0.0,0.0
 Geography,County,Norfolk City,Home,3,0,0.0,0,0.0,0.0,0.0
 Geography,County,Alexandria City,Home,3,0,0.0,0,0.0,0.0,0.0
-Geography,County,Somerset,Home,3,1,0.8,0,0.0,33.3,0.0
 Geography,County,Henrico,Home,3,0,0.0,0,0.0,0.0,0.0
 Geography,County,Henry,Home,3,0,0.0,0,0.0,0.0,0.0
 Geography,County,Orange,Home,3,1,0.8,0,0.0,33.3,0.0
@@ -1481,39 +1522,41 @@ Geography,County,New Kent,Home,0,0,0.0,0,0.0,,
 Geography,County,Suffolk City,Home,0,0,0.0,0,0.0,,
 Geography,County,Albemarle,Home,0,0,0.0,0,0.0,,
 Geography,County,Smyth,Home,0,0,0.0,0,0.0,,
-Types,Insurance Types,Auto,Auto,992,183,100.0,14,100.0,18.4,1.4
-Types,Insurance Types,Home,Home,800,123,100.0,5,100.0,15.4,0.6
-Types,Device Types,Mobile,Auto,950,171,93.4,14,100.0,18.0,1.5
-Types,Device Types,Desktop,Auto,31,11,6.0,0,0.0,35.5,0.0
+Types,Insurance Types,Auto,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Types,Insurance Types,Home,Home,837,128,100.0,5,100.0,15.3,0.6
+Types,Device Types,Mobile,Auto,987,181,93.8,14,100.0,18.3,1.4
+Types,Device Types,Desktop,Auto,31,11,5.7,0,0.0,35.5,0.0
 Types,Device Types,Not recorded,Auto,0,1,0.5,0,0.0,,
 Types,Device Types,Not tied to a device,Auto,11,0,0.0,0,0.0,0.0,0.0
-Types,Device Types,Mobile,Home,737,120,97.6,5,100.0,16.3,0.7
-Types,Device Types,Desktop,Home,43,3,2.4,0,0.0,7.0,0.0
-Types,Device Types,Not tied to a device,Home,20,0,0.0,0,0.0,0.0,0.0
-Types,Source Type,Premium Referral,Auto,256,40,21.9,3,21.4,15.6,1.2
-Types,Source Type,Email,Auto,175,43,23.5,2,14.3,24.6,1.1
-Types,Source Type,Premium Paid Search 2,Auto,158,28,15.3,3,21.4,17.7,1.9
-Types,Source Type,Native/Display/Social 2,Auto,86,13,7.1,0,0.0,15.1,0.0
-Types,Source Type,Internal SEO 2,Auto,56,5,2.7,0,0.0,8.9,0.0
-Types,Source Type,Premium Paid Search 5C,Auto,55,15,8.2,3,21.4,27.3,5.5
-Types,Source Type,Premium Paid Search 6,Auto,45,9,4.9,1,7.1,20.0,2.2
-Types,Source Type,Premium Email,Auto,41,13,7.1,2,14.3,31.7,4.9
-Types,Source Type,Premium Paid Search 3,Auto,34,5,2.7,0,0.0,14.7,0.0
+Types,Device Types,Mobile,Home,773,125,97.7,5,100.0,16.2,0.6
+Types,Device Types,Desktop,Home,43,3,2.3,0,0.0,7.0,0.0
+Types,Device Types,Not tied to a device,Home,21,0,0.0,0,0.0,0.0,0.0
+Types,Source Type,Premium Referral,Auto,265,44,22.8,3,21.4,16.6,1.1
+Types,Source Type,Email,Auto,177,43,22.3,2,14.3,24.3,1.1
+Types,Source Type,Premium Paid Search 2,Auto,160,28,14.5,3,21.4,17.5,1.9
+Types,Source Type,Native/Display/Social 2,Auto,86,13,6.7,0,0.0,15.1,0.0
+Types,Source Type,Internal SEO 2,Auto,61,6,3.1,0,0.0,9.8,0.0
+Types,Source Type,Premium Paid Search 5C,Auto,55,16,8.3,3,21.4,29.1,5.5
+Types,Source Type,Premium Paid Search 6,Auto,50,10,5.2,1,7.1,20.0,2.0
+Types,Source Type,Premium Email,Auto,44,14,7.3,2,14.3,31.8,4.5
+Types,Source Type,Premium Paid Search 3,Auto,34,5,2.6,0,0.0,14.7,0.0
 Types,Source Type,Premium Email C,Auto,25,3,1.6,0,0.0,12.0,0.0
+Types,Source Type,Paid Search,Auto,20,3,1.6,0,0.0,15.0,0.0
 Types,Source Type,Premium Referral 3,Auto,18,1,0.5,0,0.0,5.6,0.0
-Types,Source Type,Paid Search,Auto,14,3,1.6,0,0.0,21.4,0.0
-Types,Source Type,Premium Email B,Auto,12,2,1.1,0,0.0,16.7,0.0
-Types,Source Type,Internal SEO,Auto,8,2,1.1,0,0.0,25.0,0.0
+Types,Source Type,Premium Email B,Auto,13,2,1.0,0,0.0,15.4,0.0
+Types,Source Type,Internal SEO,Auto,9,3,1.6,0,0.0,33.3,0.0
 Types,Source Type,Premium Paid Search 2B,Auto,7,1,0.5,0,0.0,14.3,0.0
+Types,Source Type,Premium Social,Auto,2,1,0.5,0,0.0,50.0,0.0
 Types,Source Type,Premium Paid Search 5D,Auto,1,0,0.0,0,0.0,0.0,0.0
 Types,Source Type,Premium Paid Search 4,Auto,1,0,0.0,0,0.0,0.0,0.0
+Types,Source Type,Premium Paid Search 7,Auto,1,0,0.0,0,0.0,0.0,0.0
 Types,Source Type,Native/Display/Social,Auto,0,0,0.0,0,0.0,,
 Types,Source Type,Premium Paid Search 5,Auto,0,0,0.0,0,0.0,,
 Types,Source Type,Premium Paid Search 8,Auto,0,0,0.0,0,0.0,,
-Types,Source Type,Tier 3,Home,308,49,39.8,2,40.0,15.9,0.6
-Types,Source Type,Tier 1,Home,259,43,35.0,1,20.0,16.6,0.4
-Types,Source Type,Tier 2,Home,142,20,16.3,2,40.0,14.1,1.4
-Types,Source Type,Home SearchB,Home,51,8,6.5,0,0.0,15.7,0.0
+Types,Source Type,Tier 3,Home,317,51,39.8,2,40.0,16.1,0.6
+Types,Source Type,Tier 1,Home,280,46,35.9,1,20.0,16.4,0.4
+Types,Source Type,Tier 2,Home,149,20,15.6,2,40.0,13.4,1.3
+Types,Source Type,Home SearchB,Home,51,8,6.2,0,0.0,15.7,0.0
 Types,Source Type,Internal SEO,Home,24,1,0.8,0,0.0,4.2,0.0
 Types,Source Type,Home Search,Home,9,1,0.8,0,0.0,11.1,0.0
 Types,Source Type,Native/Display/Social 2,Home,5,1,0.8,0,0.0,20.0,0.0
@@ -1521,30 +1564,30 @@ Types,Source Type,NA,Home,1,0,0.0,0,0.0,0.0,0.0
 Types,Source Type,Premium Paid Search 5B,Home,1,0,0.0,0,0.0,0.0,0.0
 Types,Source Type,Native/Display/Social,Home,0,0,0.0,0,0.0,,
 Types,Source Type,Internal SEO 2,Home,0,0,0.0,0,0.0,,
-Types,Property Type,No value,Auto,992,183,100.0,14,100.0,18.4,1.4
-Types,Property Type,Single Family Home,Home,662,100,81.3,5,100.0,15.1,0.8
-Types,Property Type,Townhome,Home,121,20,16.3,0,0.0,16.5,0.0
-Types,Property Type,Condominium,Home,17,3,2.4,0,0.0,17.6,0.0
+Types,Property Type,No value,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Types,Property Type,Single Family Home,Home,688,105,82.0,5,100.0,15.3,0.7
+Types,Property Type,Townhome,Home,126,20,15.6,0,0.0,15.9,0.0
+Types,Property Type,Condominium,Home,19,3,2.3,0,0.0,15.8,0.0
+Types,Property Type,Duplex,Home,4,0,0.0,0,0.0,0.0,0.0
 Types,Property Type,Multi Family Home,Home,0,0,0.0,0,0.0,,
-Types,Property Type,Duplex,Home,0,0,0.0,0,0.0,,
-Types,Life Coverage Type,No value,Auto,992,183,100.0,14,100.0,18.4,1.4
-Types,Life Coverage Type,No value,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,Age (10-year bands),Under 20,Auto,15,5,2.7,1,7.1,33.3,6.7
-Consumer Attributes,Age (10-year bands),20 to 29,Auto,19,4,2.2,0,0.0,21.1,0.0
+Types,Life Coverage Type,No value,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Types,Life Coverage Type,No value,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,Age (10-year bands),Under 20,Auto,15,5,2.6,1,7.1,33.3,6.7
+Consumer Attributes,Age (10-year bands),20 to 29,Auto,21,4,2.1,0,0.0,19.0,0.0
 Consumer Attributes,Age (10-year bands),30 to 39,Auto,22,3,1.6,0,0.0,13.6,0.0
-Consumer Attributes,Age (10-year bands),40 to 49,Auto,55,8,4.4,0,0.0,14.5,0.0
-Consumer Attributes,Age (10-year bands),50 to 59,Auto,171,35,19.1,3,21.4,20.5,1.8
-Consumer Attributes,Age (10-year bands),60 to 69,Auto,525,86,47.0,7,50.0,16.4,1.3
-Consumer Attributes,Age (10-year bands),70 to 79,Auto,121,26,14.2,2,14.3,21.5,1.7
-Consumer Attributes,Age (10-year bands),80 to 89,Auto,61,15,8.2,1,7.1,24.6,1.6
+Consumer Attributes,Age (10-year bands),40 to 49,Auto,56,9,4.7,0,0.0,16.1,0.0
+Consumer Attributes,Age (10-year bands),50 to 59,Auto,175,35,18.1,3,21.4,20.0,1.7
+Consumer Attributes,Age (10-year bands),60 to 69,Auto,555,95,49.2,7,50.0,17.1,1.3
+Consumer Attributes,Age (10-year bands),70 to 79,Auto,121,26,13.5,2,14.3,21.5,1.7
+Consumer Attributes,Age (10-year bands),80 to 89,Auto,61,15,7.8,1,7.1,24.6,1.6
 Consumer Attributes,Age (10-year bands),90 and over,Auto,3,1,0.5,0,0.0,33.3,0.0
-Consumer Attributes,Age (single years),18,Auto,9,4,2.2,1,7.1,44.4,11.1
+Consumer Attributes,Age (single years),18,Auto,9,4,2.1,1,7.1,44.4,11.1
 Consumer Attributes,Age (single years),19,Auto,6,1,0.5,0,0.0,16.7,0.0
-Consumer Attributes,Age (single years),20,Auto,3,1,0.5,0,0.0,33.3,0.0
+Consumer Attributes,Age (single years),20,Auto,4,1,0.5,0,0.0,25.0,0.0
 Consumer Attributes,Age (single years),21,Auto,7,1,0.5,0,0.0,14.3,0.0
 Consumer Attributes,Age (single years),22,Auto,0,0,0.0,0,0.0,,
 Consumer Attributes,Age (single years),23,Auto,1,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Age (single years),24,Auto,0,0,0.0,0,0.0,,
+Consumer Attributes,Age (single years),24,Auto,1,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),25,Auto,2,1,0.5,0,0.0,50.0,0.0
 Consumer Attributes,Age (single years),26,Auto,1,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),27,Auto,2,0,0.0,0,0.0,0.0,0.0
@@ -1562,63 +1605,63 @@ Consumer Attributes,Age (single years),38,Auto,1,1,0.5,0,0.0,100.0,0.0
 Consumer Attributes,Age (single years),39,Auto,3,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),40,Auto,3,1,0.5,0,0.0,33.3,0.0
 Consumer Attributes,Age (single years),41,Auto,2,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Age (single years),42,Auto,5,2,1.1,0,0.0,40.0,0.0
+Consumer Attributes,Age (single years),42,Auto,5,2,1.0,0,0.0,40.0,0.0
 Consumer Attributes,Age (single years),43,Auto,1,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),44,Auto,7,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Age (single years),45,Auto,15,3,1.6,0,0.0,20.0,0.0
-Consumer Attributes,Age (single years),46,Auto,9,2,1.1,0,0.0,22.2,0.0
+Consumer Attributes,Age (single years),45,Auto,16,4,2.1,0,0.0,25.0,0.0
+Consumer Attributes,Age (single years),46,Auto,9,2,1.0,0,0.0,22.2,0.0
 Consumer Attributes,Age (single years),47,Auto,4,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),48,Auto,4,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),49,Auto,5,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),50,Auto,7,1,0.5,1,7.1,14.3,14.3
-Consumer Attributes,Age (single years),51,Auto,6,2,1.1,0,0.0,33.3,0.0
+Consumer Attributes,Age (single years),51,Auto,6,2,1.0,0,0.0,33.3,0.0
 Consumer Attributes,Age (single years),52,Auto,7,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),53,Auto,12,1,0.5,0,0.0,8.3,0.0
-Consumer Attributes,Age (single years),54,Auto,16,2,1.1,0,0.0,12.5,0.0
+Consumer Attributes,Age (single years),54,Auto,16,2,1.0,0,0.0,12.5,0.0
 Consumer Attributes,Age (single years),55,Auto,20,3,1.6,1,7.1,15.0,5.0
-Consumer Attributes,Age (single years),56,Auto,18,4,2.2,0,0.0,22.2,0.0
-Consumer Attributes,Age (single years),57,Auto,28,5,2.7,0,0.0,17.9,0.0
-Consumer Attributes,Age (single years),58,Auto,26,9,4.9,0,0.0,34.6,0.0
-Consumer Attributes,Age (single years),59,Auto,31,8,4.4,1,7.1,25.8,3.2
-Consumer Attributes,Age (single years),60,Auto,32,5,2.7,0,0.0,15.6,0.0
-Consumer Attributes,Age (single years),61,Auto,23,2,1.1,0,0.0,8.7,0.0
-Consumer Attributes,Age (single years),62,Auto,37,6,3.3,0,0.0,16.2,0.0
-Consumer Attributes,Age (single years),63,Auto,52,10,5.5,1,7.1,19.2,1.9
-Consumer Attributes,Age (single years),64,Auto,38,8,4.4,1,7.1,21.1,2.6
-Consumer Attributes,Age (single years),65,Auto,61,13,7.1,2,14.3,21.3,3.3
-Consumer Attributes,Age (single years),66,Auto,64,6,3.3,0,0.0,9.4,0.0
-Consumer Attributes,Age (single years),67,Auto,67,13,7.1,0,0.0,19.4,0.0
-Consumer Attributes,Age (single years),68,Auto,71,11,6.0,2,14.3,15.5,2.8
-Consumer Attributes,Age (single years),69,Auto,80,12,6.6,1,7.1,15.0,1.2
+Consumer Attributes,Age (single years),56,Auto,20,4,2.1,0,0.0,20.0,0.0
+Consumer Attributes,Age (single years),57,Auto,30,5,2.6,0,0.0,16.7,0.0
+Consumer Attributes,Age (single years),58,Auto,26,9,4.7,0,0.0,34.6,0.0
+Consumer Attributes,Age (single years),59,Auto,31,8,4.1,1,7.1,25.8,3.2
+Consumer Attributes,Age (single years),60,Auto,35,5,2.6,0,0.0,14.3,0.0
+Consumer Attributes,Age (single years),61,Auto,24,3,1.6,0,0.0,12.5,0.0
+Consumer Attributes,Age (single years),62,Auto,38,6,3.1,0,0.0,15.8,0.0
+Consumer Attributes,Age (single years),63,Auto,57,11,5.7,1,7.1,19.3,1.8
+Consumer Attributes,Age (single years),64,Auto,41,9,4.7,1,7.1,22.0,2.4
+Consumer Attributes,Age (single years),65,Auto,64,16,8.3,2,14.3,25.0,3.1
+Consumer Attributes,Age (single years),66,Auto,68,7,3.6,0,0.0,10.3,0.0
+Consumer Attributes,Age (single years),67,Auto,72,14,7.3,0,0.0,19.4,0.0
+Consumer Attributes,Age (single years),68,Auto,74,12,6.2,2,14.3,16.2,2.7
+Consumer Attributes,Age (single years),69,Auto,82,12,6.2,1,7.1,14.6,1.2
 Consumer Attributes,Age (single years),70,Auto,8,1,0.5,0,0.0,12.5,0.0
 Consumer Attributes,Age (single years),71,Auto,8,1,0.5,0,0.0,12.5,0.0
-Consumer Attributes,Age (single years),72,Auto,14,4,2.2,0,0.0,28.6,0.0
-Consumer Attributes,Age (single years),73,Auto,16,8,4.4,1,7.1,50.0,6.2
-Consumer Attributes,Age (single years),74,Auto,11,2,1.1,0,0.0,18.2,0.0
-Consumer Attributes,Age (single years),75,Auto,17,2,1.1,0,0.0,11.8,0.0
+Consumer Attributes,Age (single years),72,Auto,14,4,2.1,0,0.0,28.6,0.0
+Consumer Attributes,Age (single years),73,Auto,16,8,4.1,1,7.1,50.0,6.2
+Consumer Attributes,Age (single years),74,Auto,11,2,1.0,0,0.0,18.2,0.0
+Consumer Attributes,Age (single years),75,Auto,17,2,1.0,0,0.0,11.8,0.0
 Consumer Attributes,Age (single years),76,Auto,16,1,0.5,0,0.0,6.2,0.0
-Consumer Attributes,Age (single years),77,Auto,9,2,1.1,0,0.0,22.2,0.0
-Consumer Attributes,Age (single years),78,Auto,14,4,2.2,1,7.1,28.6,7.1
+Consumer Attributes,Age (single years),77,Auto,9,2,1.0,0,0.0,22.2,0.0
+Consumer Attributes,Age (single years),78,Auto,14,4,2.1,1,7.1,28.6,7.1
 Consumer Attributes,Age (single years),79,Auto,8,1,0.5,0,0.0,12.5,0.0
 Consumer Attributes,Age (single years),80,Auto,7,1,0.5,0,0.0,14.3,0.0
-Consumer Attributes,Age (single years),81,Auto,8,2,1.1,0,0.0,25.0,0.0
-Consumer Attributes,Age (single years),82,Auto,9,2,1.1,0,0.0,22.2,0.0
-Consumer Attributes,Age (single years),83,Auto,6,2,1.1,0,0.0,33.3,0.0
+Consumer Attributes,Age (single years),81,Auto,8,2,1.0,0,0.0,25.0,0.0
+Consumer Attributes,Age (single years),82,Auto,9,2,1.0,0,0.0,22.2,0.0
+Consumer Attributes,Age (single years),83,Auto,6,2,1.0,0,0.0,33.3,0.0
 Consumer Attributes,Age (single years),84,Auto,6,1,0.5,0,0.0,16.7,0.0
 Consumer Attributes,Age (single years),85,Auto,4,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Age (single years),86,Auto,6,2,1.1,0,0.0,33.3,0.0
+Consumer Attributes,Age (single years),86,Auto,6,2,1.0,0,0.0,33.3,0.0
 Consumer Attributes,Age (single years),87,Auto,8,1,0.5,0,0.0,12.5,0.0
 Consumer Attributes,Age (single years),88,Auto,3,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Age (single years),89,Auto,4,4,2.2,1,7.1,100.0,25.0
+Consumer Attributes,Age (single years),89,Auto,4,4,2.1,1,7.1,100.0,25.0
 Consumer Attributes,Age (single years),90,Auto,2,1,0.5,0,0.0,50.0,0.0
 Consumer Attributes,Age (single years),91,Auto,1,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (10-year bands),20 to 29,Home,3,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (10-year bands),30 to 39,Home,14,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Age (10-year bands),40 to 49,Home,42,7,5.7,0,0.0,16.7,0.0
-Consumer Attributes,Age (10-year bands),50 to 59,Home,114,19,15.4,0,0.0,16.7,0.0
-Consumer Attributes,Age (10-year bands),60 to 69,Home,448,83,67.5,4,80.0,18.5,0.9
-Consumer Attributes,Age (10-year bands),70 to 79,Home,157,13,10.6,1,20.0,8.3,0.6
-Consumer Attributes,Age (10-year bands),80 to 89,Home,18,1,0.8,0,0.0,5.6,0.0
+Consumer Attributes,Age (10-year bands),40 to 49,Home,44,7,5.5,0,0.0,15.9,0.0
+Consumer Attributes,Age (10-year bands),50 to 59,Home,119,19,14.8,0,0.0,16.0,0.0
+Consumer Attributes,Age (10-year bands),60 to 69,Home,457,86,67.2,4,80.0,18.8,0.9
+Consumer Attributes,Age (10-year bands),70 to 79,Home,176,15,11.7,1,20.0,8.5,0.6
+Consumer Attributes,Age (10-year bands),80 to 89,Home,20,1,0.8,0,0.0,5.0,0.0
 Consumer Attributes,Age (10-year bands),90 and over,Home,4,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),22,Home,1,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),25,Home,1,0,0.0,0,0.0,0.0,0.0
@@ -1638,43 +1681,43 @@ Consumer Attributes,Age (single years),40,Home,3,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),41,Home,4,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),42,Home,5,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),43,Home,2,2,1.6,0,0.0,100.0,0.0
-Consumer Attributes,Age (single years),44,Home,2,1,0.8,0,0.0,50.0,0.0
+Consumer Attributes,Age (single years),44,Home,3,1,0.8,0,0.0,33.3,0.0
 Consumer Attributes,Age (single years),45,Home,6,1,0.8,0,0.0,16.7,0.0
-Consumer Attributes,Age (single years),46,Home,3,0,0.0,0,0.0,0.0,0.0
+Consumer Attributes,Age (single years),46,Home,4,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),47,Home,4,1,0.8,0,0.0,25.0,0.0
 Consumer Attributes,Age (single years),48,Home,4,1,0.8,0,0.0,25.0,0.0
 Consumer Attributes,Age (single years),49,Home,9,1,0.8,0,0.0,11.1,0.0
-Consumer Attributes,Age (single years),50,Home,4,0,0.0,0,0.0,0.0,0.0
+Consumer Attributes,Age (single years),50,Home,5,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),51,Home,8,1,0.8,0,0.0,12.5,0.0
 Consumer Attributes,Age (single years),52,Home,3,1,0.8,0,0.0,33.3,0.0
 Consumer Attributes,Age (single years),53,Home,7,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Age (single years),54,Home,9,4,3.3,0,0.0,44.4,0.0
+Consumer Attributes,Age (single years),54,Home,9,4,3.1,0,0.0,44.4,0.0
 Consumer Attributes,Age (single years),55,Home,11,2,1.6,0,0.0,18.2,0.0
-Consumer Attributes,Age (single years),56,Home,13,2,1.6,0,0.0,15.4,0.0
+Consumer Attributes,Age (single years),56,Home,15,2,1.6,0,0.0,13.3,0.0
 Consumer Attributes,Age (single years),57,Home,8,1,0.8,0,0.0,12.5,0.0
-Consumer Attributes,Age (single years),58,Home,28,5,4.1,0,0.0,17.9,0.0
-Consumer Attributes,Age (single years),59,Home,23,3,2.4,0,0.0,13.0,0.0
-Consumer Attributes,Age (single years),60,Home,29,7,5.7,0,0.0,24.1,0.0
-Consumer Attributes,Age (single years),61,Home,41,9,7.3,0,0.0,22.0,0.0
-Consumer Attributes,Age (single years),62,Home,24,4,3.3,2,40.0,16.7,8.3
-Consumer Attributes,Age (single years),63,Home,29,7,5.7,0,0.0,24.1,0.0
-Consumer Attributes,Age (single years),64,Home,46,8,6.5,0,0.0,17.4,0.0
-Consumer Attributes,Age (single years),65,Home,51,9,7.3,0,0.0,17.6,0.0
-Consumer Attributes,Age (single years),66,Home,53,8,6.5,1,20.0,15.1,1.9
-Consumer Attributes,Age (single years),67,Home,51,11,8.9,0,0.0,21.6,0.0
-Consumer Attributes,Age (single years),68,Home,64,11,8.9,0,0.0,17.2,0.0
-Consumer Attributes,Age (single years),69,Home,60,9,7.3,1,20.0,15.0,1.7
-Consumer Attributes,Age (single years),70,Home,73,12,9.8,1,20.0,16.4,1.4
-Consumer Attributes,Age (single years),71,Home,12,0,0.0,0,0.0,0.0,0.0
+Consumer Attributes,Age (single years),58,Home,29,5,3.9,0,0.0,17.2,0.0
+Consumer Attributes,Age (single years),59,Home,24,3,2.3,0,0.0,12.5,0.0
+Consumer Attributes,Age (single years),60,Home,29,7,5.5,0,0.0,24.1,0.0
+Consumer Attributes,Age (single years),61,Home,43,10,7.8,0,0.0,23.3,0.0
+Consumer Attributes,Age (single years),62,Home,25,4,3.1,2,40.0,16.0,8.0
+Consumer Attributes,Age (single years),63,Home,29,7,5.5,0,0.0,24.1,0.0
+Consumer Attributes,Age (single years),64,Home,46,8,6.2,0,0.0,17.4,0.0
+Consumer Attributes,Age (single years),65,Home,51,9,7.0,0,0.0,17.6,0.0
+Consumer Attributes,Age (single years),66,Home,53,8,6.2,1,20.0,15.1,1.9
+Consumer Attributes,Age (single years),67,Home,53,11,8.6,0,0.0,20.8,0.0
+Consumer Attributes,Age (single years),68,Home,65,12,9.4,0,0.0,18.5,0.0
+Consumer Attributes,Age (single years),69,Home,63,10,7.8,1,20.0,15.9,1.6
+Consumer Attributes,Age (single years),70,Home,75,13,10.2,1,20.0,17.3,1.3
+Consumer Attributes,Age (single years),71,Home,15,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),72,Home,14,1,0.8,0,0.0,7.1,0.0
-Consumer Attributes,Age (single years),73,Home,10,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Age (single years),74,Home,11,0,0.0,0,0.0,0.0,0.0
+Consumer Attributes,Age (single years),73,Home,13,0,0.0,0,0.0,0.0,0.0
+Consumer Attributes,Age (single years),74,Home,14,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),75,Home,8,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Age (single years),76,Home,8,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Age (single years),77,Home,6,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Age (single years),78,Home,4,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Age (single years),79,Home,11,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Age (single years),80,Home,5,0,0.0,0,0.0,0.0,0.0
+Consumer Attributes,Age (single years),76,Home,9,0,0.0,0,0.0,0.0,0.0
+Consumer Attributes,Age (single years),77,Home,7,0,0.0,0,0.0,0.0,0.0
+Consumer Attributes,Age (single years),78,Home,8,1,0.8,0,0.0,12.5,0.0
+Consumer Attributes,Age (single years),79,Home,13,0,0.0,0,0.0,0.0,0.0
+Consumer Attributes,Age (single years),80,Home,7,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),81,Home,1,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),82,Home,4,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),83,Home,3,0,0.0,0,0.0,0.0,0.0
@@ -1687,66 +1730,72 @@ Consumer Attributes,Age (single years),91,Home,0,0,0.0,0,0.0,,
 Consumer Attributes,Age (single years),93,Home,0,0,0.0,0,0.0,,
 Consumer Attributes,Age (single years),95,Home,1,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Age (single years),124,Home,2,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Currently Insured,Yes,Auto,992,183,100.0,14,100.0,18.4,1.4
-Consumer Attributes,Currently Insured,Yes,Home,516,84,68.3,3,60.0,16.3,0.6
-Consumer Attributes,Currently Insured,No,Home,284,39,31.7,2,40.0,13.7,0.7
-Consumer Attributes,Home Owner,Yes,Auto,658,115,62.8,9,64.3,17.5,1.4
-Consumer Attributes,Home Owner,No,Auto,334,68,37.2,5,35.7,20.4,1.5
-Consumer Attributes,Home Owner,Yes,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,Continuous Coverage,1 year,Auto,300,58,31.7,6,42.9,19.3,2.0
-Consumer Attributes,Continuous Coverage,2 years,Auto,190,38,20.8,0,0.0,20.0,0.0
-Consumer Attributes,Continuous Coverage,3 years,Auto,87,14,7.7,1,7.1,16.1,1.1
-Consumer Attributes,Continuous Coverage,4 years,Auto,132,24,13.1,1,7.1,18.2,0.8
-Consumer Attributes,Continuous Coverage,5 years,Auto,283,49,26.8,6,42.9,17.3,2.1
-Consumer Attributes,Continuous Coverage,0 years,Home,284,39,31.7,2,40.0,13.7,0.7
-Consumer Attributes,Continuous Coverage,1 year,Home,516,84,68.3,3,60.0,16.3,0.6
-Consumer Attributes,Marital Status,Single,Auto,634,125,68.3,11,78.6,19.7,1.7
-Consumer Attributes,Marital Status,Married,Auto,358,58,31.7,3,21.4,16.2,0.8
-Consumer Attributes,Marital Status,Single,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,Education,Associate degree,Auto,990,183,100.0,14,100.0,18.5,1.4
+Consumer Attributes,Gender,Male,Auto,658,122,63.2,11,78.6,18.5,1.7
+Consumer Attributes,Gender,Female,Auto,371,71,36.8,3,21.4,19.1,0.8
+Consumer Attributes,Gender,Male,Home,511,72,56.2,3,60.0,14.1,0.6
+Consumer Attributes,Gender,Female,Home,326,56,43.8,2,40.0,17.2,0.6
+Consumer Attributes,Currently Insured,Yes,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Consumer Attributes,Currently Insured,Yes,Home,542,89,69.5,3,60.0,16.4,0.6
+Consumer Attributes,Currently Insured,No,Home,295,39,30.5,2,40.0,13.2,0.7
+Consumer Attributes,Home Owner,Yes,Auto,695,125,64.8,9,64.3,18.0,1.3
+Consumer Attributes,Home Owner,No,Auto,334,68,35.2,5,35.7,20.4,1.5
+Consumer Attributes,Home Owner,Yes,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,Continuous Coverage,1 year,Auto,305,59,30.6,6,42.9,19.3,2.0
+Consumer Attributes,Continuous Coverage,2 years,Auto,200,41,21.2,0,0.0,20.5,0.0
+Consumer Attributes,Continuous Coverage,3 years,Auto,92,17,8.8,1,7.1,18.5,1.1
+Consumer Attributes,Continuous Coverage,4 years,Auto,143,25,13.0,1,7.1,17.5,0.7
+Consumer Attributes,Continuous Coverage,5 years,Auto,289,51,26.4,6,42.9,17.6,2.1
+Consumer Attributes,Continuous Coverage,0 years,Home,295,39,30.5,2,40.0,13.2,0.7
+Consumer Attributes,Continuous Coverage,1 year,Home,542,89,69.5,3,60.0,16.4,0.6
+Consumer Attributes,Marital Status,Single,Auto,653,128,66.3,11,78.6,19.6,1.7
+Consumer Attributes,Marital Status,Married,Auto,376,65,33.7,3,21.4,17.3,0.8
+Consumer Attributes,Marital Status,Single,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,Education,Associate degree,Auto,1024,191,99.0,14,100.0,18.7,1.4
+Consumer Attributes,Education,BachelorsDegree,Auto,3,2,1.0,0,0.0,66.7,0.0
 Consumer Attributes,Education,SomeCollege,Auto,1,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Education,HighSchoolDiploma,Auto,1,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Education,No value,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,Credit Rating,Good,Auto,991,183,100.0,14,100.0,18.5,1.4
+Consumer Attributes,Education,No value,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,Credit Rating,Good,Auto,1027,192,99.5,14,100.0,18.7,1.4
+Consumer Attributes,Credit Rating,Excellent,Auto,1,1,0.5,0,0.0,100.0,0.0
 Consumer Attributes,Credit Rating,Average,Auto,1,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Credit Rating,Good,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,Military Affiliation,Yes,Auto,165,34,18.6,4,28.6,20.6,2.4
-Consumer Attributes,Military Affiliation,No,Auto,827,149,81.4,10,71.4,18.0,1.2
-Consumer Attributes,Military Affiliation,Yes,Home,117,17,13.8,1,20.0,14.5,0.9
-Consumer Attributes,Military Affiliation,No,Home,683,106,86.2,4,80.0,15.5,0.6
-Consumer Attributes,Number of drivers,1,Auto,956,174,95.1,13,92.9,18.2,1.4
-Consumer Attributes,Number of drivers,2,Auto,30,8,4.4,1,7.1,26.7,3.3
+Consumer Attributes,Credit Rating,Good,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,Military Affiliation,Yes,Auto,171,36,18.7,4,28.6,21.1,2.3
+Consumer Attributes,Military Affiliation,No,Auto,858,157,81.3,10,71.4,18.3,1.2
+Consumer Attributes,Military Affiliation,Yes,Home,117,17,13.3,1,20.0,14.5,0.9
+Consumer Attributes,Military Affiliation,No,Home,720,111,86.7,4,80.0,15.4,0.6
+Consumer Attributes,Number of drivers,1,Auto,991,183,94.8,13,92.9,18.5,1.3
+Consumer Attributes,Number of drivers,2,Auto,32,9,4.7,1,7.1,28.1,3.1
 Consumer Attributes,Number of drivers,3,Auto,5,1,0.5,0,0.0,20.0,0.0
 Consumer Attributes,Number of drivers,4,Auto,1,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Number of drivers,0,Home,800,123,100.0,5,100.0,15.4,0.6
+Consumer Attributes,Number of drivers,0,Home,837,128,100.0,5,100.0,15.3,0.6
 Consumer Attributes,Number of vehicles,0,Auto,0,0,0.0,0,0.0,,
-Consumer Attributes,Number of vehicles,1,Auto,601,120,65.6,10,71.4,20.0,1.7
-Consumer Attributes,Number of vehicles,2,Auto,380,62,33.9,4,28.6,16.3,1.1
+Consumer Attributes,Number of vehicles,1,Auto,625,126,65.3,10,71.4,20.2,1.6
+Consumer Attributes,Number of vehicles,2,Auto,393,66,34.2,4,28.6,16.8,1.0
 Consumer Attributes,Number of vehicles,3,Auto,8,1,0.5,0,0.0,12.5,0.0
 Consumer Attributes,Number of vehicles,4,Auto,2,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Number of vehicles,5,Auto,1,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Number of vehicles,0,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,License Status,Active,Auto,992,183,100.0,14,100.0,18.4,1.4
-Consumer Attributes,License Status,No value,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,Violations,No,Auto,992,183,100.0,14,100.0,18.4,1.4
-Consumer Attributes,Violations,No,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,DUI,No,Auto,992,183,100.0,14,100.0,18.4,1.4
-Consumer Attributes,DUI,No,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,Accidents,No,Auto,992,183,100.0,14,100.0,18.4,1.4
-Consumer Attributes,Accidents,No,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,Tobacco,No,Auto,992,183,100.0,14,100.0,18.4,1.4
-Consumer Attributes,Tobacco,No,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,Major Health Conditions,No,Auto,992,183,100.0,14,100.0,18.4,1.4
-Consumer Attributes,Major Health Conditions,No,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,Life Coverage Amount,No value,Auto,992,183,100.0,14,100.0,18.4,1.4
-Consumer Attributes,Life Coverage Amount,No value,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,Property Age,Not given,Auto,992,183,100.0,14,100.0,18.4,1.4
-Consumer Attributes,Property Age,New,Home,2,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Property Age,5 years,Home,5,1,0.8,0,0.0,20.0,0.0
-Consumer Attributes,Property Age,10 years,Home,28,5,4.1,0,0.0,17.9,0.0
-Consumer Attributes,Property Age,20 years,Home,55,9,7.3,0,0.0,16.4,0.0
-Consumer Attributes,Property Age,30 years,Home,173,42,34.1,1,20.0,24.3,0.6
-Consumer Attributes,Property Age,Over 40 years,Home,34,4,3.3,0,0.0,11.8,0.0
+Consumer Attributes,Number of vehicles,0,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,License Status,Active,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Consumer Attributes,License Status,No value,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,Violations,No,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Consumer Attributes,Violations,No,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,DUI,No,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Consumer Attributes,DUI,No,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,Accidents,No,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Consumer Attributes,Accidents,No,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,Tobacco,No,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Consumer Attributes,Tobacco,No,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,Major Health Conditions,No,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Consumer Attributes,Major Health Conditions,No,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,Life Coverage Amount,No value,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Consumer Attributes,Life Coverage Amount,No value,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,Property Age,Not given,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Consumer Attributes,Property Age,New,Home,3,1,0.8,0,0.0,33.3,0.0
+Consumer Attributes,Property Age,5 years,Home,7,1,0.8,0,0.0,14.3,0.0
+Consumer Attributes,Property Age,10 years,Home,33,6,4.7,0,0.0,18.2,0.0
+Consumer Attributes,Property Age,20 years,Home,62,9,7.0,0,0.0,14.5,0.0
+Consumer Attributes,Property Age,30 years,Home,190,45,35.2,1,20.0,23.7,0.5
+Consumer Attributes,Property Age,Over 40 years,Home,38,4,3.1,0,0.0,10.5,0.0
 Consumer Attributes,Property Age,Built 2026,Home,7,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Property Age,Built 2025,Home,2,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Property Age,Built 2021,Home,5,1,0.8,0,0.0,20.0,0.0
@@ -1756,17 +1805,17 @@ Consumer Attributes,Property Age,Built 2015,Home,13,1,0.8,0,0.0,7.7,0.0
 Consumer Attributes,Property Age,Built 2014,Home,2,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Property Age,Built 2011,Home,8,1,0.8,0,0.0,12.5,0.0
 Consumer Attributes,Property Age,Built 2010,Home,11,1,0.8,0,0.0,9.1,0.0
-Consumer Attributes,Property Age,Built 2006,Home,35,3,2.4,0,0.0,8.6,0.0
-Consumer Attributes,Property Age,Built 2005,Home,30,4,3.3,0,0.0,13.3,0.0
+Consumer Attributes,Property Age,Built 2006,Home,35,3,2.3,0,0.0,8.6,0.0
+Consumer Attributes,Property Age,Built 2005,Home,30,4,3.1,0,0.0,13.3,0.0
 Consumer Attributes,Property Age,Built 2004,Home,7,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Property Age,Built 2001,Home,18,2,1.6,0,0.0,11.1,0.0
 Consumer Attributes,Property Age,Built 2000,Home,3,0,0.0,0,0.0,0.0,0.0
-Consumer Attributes,Property Age,Built 1996,Home,34,7,5.7,0,0.0,20.6,0.0
-Consumer Attributes,Property Age,Built 1995,Home,44,3,2.4,0,0.0,6.8,0.0
+Consumer Attributes,Property Age,Built 1996,Home,34,7,5.5,0,0.0,20.6,0.0
+Consumer Attributes,Property Age,Built 1995,Home,44,3,2.3,0,0.0,6.8,0.0
 Consumer Attributes,Property Age,Built 1991,Home,4,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Property Age,Built 1990,Home,5,1,0.8,0,0.0,20.0,0.0
-Consumer Attributes,Property Age,Built 1986,Home,85,18,14.6,2,40.0,21.2,2.4
-Consumer Attributes,Property Age,Built 1985,Home,93,9,7.3,0,0.0,9.7,0.0
+Consumer Attributes,Property Age,Built 1986,Home,85,18,14.1,2,40.0,21.2,2.4
+Consumer Attributes,Property Age,Built 1985,Home,93,9,7.0,0,0.0,9.7,0.0
 Consumer Attributes,Property Age,Built 1980,Home,3,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Property Age,Built 1976,Home,2,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Property Age,Built 1975,Home,9,1,0.8,0,0.0,11.1,0.0
@@ -1782,9 +1831,9 @@ Consumer Attributes,Property Age,Built 1925,Home,1,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Property Age,Built 1920,Home,4,1,0.8,0,0.0,25.0,0.0
 Consumer Attributes,Property Age,Built 1905,Home,2,0,0.0,0,0.0,0.0,0.0
 Consumer Attributes,Property Age,0,Home,14,2,1.6,0,0.0,14.3,0.0
-Consumer Attributes,Property Age,Not given,Home,14,2,1.6,2,40.0,14.3,14.3
+Consumer Attributes,Property Age,Not given,Home,15,2,1.6,2,40.0,13.3,13.3
 Consumer Attributes,Property Age,20,Home,0,0,0.0,0,0.0,,
-Consumer Attributes,Commercial Coverage Type,No value,Auto,992,183,100.0,14,100.0,18.4,1.4
-Consumer Attributes,Commercial Coverage Type,No value,Home,800,123,100.0,5,100.0,15.4,0.6
-Consumer Attributes,Household Income,No value,Auto,992,183,100.0,14,100.0,18.4,1.4
-Consumer Attributes,Household Income,No value,Home,800,123,100.0,5,100.0,15.4,0.6
+Consumer Attributes,Commercial Coverage Type,No value,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Consumer Attributes,Commercial Coverage Type,No value,Home,837,128,100.0,5,100.0,15.3,0.6
+Consumer Attributes,Household Income,No value,Auto,1029,193,100.0,14,100.0,18.8,1.4
+Consumer Attributes,Household Income,No value,Home,837,128,100.0,5,100.0,15.3,0.6

@@ -5,97 +5,212 @@
   "redirects": [
     {
       "source": "/Kiefer-Colbourne-Campaign-Overview-Since-Launch-11-13-26",
-      "destination": "/Kiefer-Colbourne-Campaign-Overview-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Campaign-Overview-Since-Launch-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Campaign-Overview-Since-Launch-11-13-26.html",
-      "destination": "/Kiefer-Colbourne-Campaign-Overview-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Campaign-Overview-Since-Launch-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Monthly-Sales-by-Source-11-13-26",
-      "destination": "/Kiefer-Colbourne-Monthly-Sales-by-Source-11-21-26",
+      "destination": "/Kiefer-Colbourne-Monthly-Sales-by-Source-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Monthly-Sales-by-Source-11-13-26.html",
-      "destination": "/Kiefer-Colbourne-Monthly-Sales-by-Source-11-21-26",
+      "destination": "/Kiefer-Colbourne-Monthly-Sales-by-Source-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Auto-Campaign-Performance-Since-Launch-11-13-26",
-      "destination": "/Kiefer-Colbourne-Auto-Campaign-Performance-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Auto-Campaign-Performance-Since-Launch-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Auto-Campaign-Performance-Since-Launch-11-13-26.html",
-      "destination": "/Kiefer-Colbourne-Auto-Campaign-Performance-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Auto-Campaign-Performance-Since-Launch-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Auto-Weekend-Campaign-Since-Launch-11-13-26",
-      "destination": "/Kiefer-Colbourne-Auto-Weekend-Campaign-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Auto-Weekend-Campaign-Since-Launch-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Auto-Weekend-Campaign-Since-Launch-11-13-26.html",
-      "destination": "/Kiefer-Colbourne-Auto-Weekend-Campaign-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Auto-Weekend-Campaign-Since-Launch-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Home-Campaign-Performance-Since-Launch-11-13-26",
-      "destination": "/Kiefer-Colbourne-Home-Campaign-Performance-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Home-Campaign-Performance-Since-Launch-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Home-Campaign-Performance-Since-Launch-11-13-26.html",
-      "destination": "/Kiefer-Colbourne-Home-Campaign-Performance-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Home-Campaign-Performance-Since-Launch-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Auto-Lead-Marketplace-Since-Launch-11-13-26",
-      "destination": "/Kiefer-Colbourne-Auto-Lead-Marketplace-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Lead-Marketplace-Since-Launch-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Auto-Lead-Marketplace-Since-Launch-11-13-26.html",
-      "destination": "/Kiefer-Colbourne-Auto-Lead-Marketplace-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Lead-Marketplace-Since-Launch-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Source-ZIP-Sales-11-13-26",
-      "destination": "/Kiefer-Colbourne-Source-ZIP-Sales-11-21-26",
+      "destination": "/Kiefer-Colbourne-Source-ZIP-Sales-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Source-ZIP-Sales-11-13-26.html",
-      "destination": "/Kiefer-Colbourne-Source-ZIP-Sales-11-21-26",
+      "destination": "/Kiefer-Colbourne-Source-ZIP-Sales-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Producer-Pipeline-11-13-26",
-      "destination": "/Kiefer-Colbourne-Producer-Pipeline-11-21-26",
+      "destination": "/Kiefer-Colbourne-Producer-Pipeline-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Producer-Pipeline-11-13-26.html",
-      "destination": "/Kiefer-Colbourne-Producer-Pipeline-11-21-26",
+      "destination": "/Kiefer-Colbourne-Producer-Pipeline-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Inbound-Call-Review-11-13-26",
-      "destination": "/Kiefer-Colbourne-Inbound-Call-Review-11-21-26",
+      "destination": "/Kiefer-Colbourne-Inbound-Call-Review-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-Inbound-Call-Review-11-13-26.html",
-      "destination": "/Kiefer-Colbourne-Inbound-Call-Review-11-21-26",
+      "destination": "/Kiefer-Colbourne-Inbound-Call-Review-12-10-26",
       "permanent": false
     },
     {
       "source": "/Kiefer-Colbourne-ZIP-Sales-11-13-26.csv",
-      "destination": "/Kiefer-Colbourne-ZIP-Sales-11-21-26.csv",
+      "destination": "/Kiefer-Colbourne-ZIP-Sales-12-10-26.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Analytics-Breakdowns-11-21-26.csv",
+      "destination": "/Kiefer-Colbourne-Analytics-Breakdowns-12-10-26.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Auto-Campaign-Performance-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Auto-Campaign-Performance-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Auto-Campaign-Performance-Since-Launch-11-21-26.html",
+      "destination": "/Kiefer-Colbourne-Auto-Campaign-Performance-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Auto-Lead-Marketplace-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Lead-Marketplace-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Auto-Lead-Marketplace-Since-Launch-11-21-26.html",
+      "destination": "/Kiefer-Colbourne-Lead-Marketplace-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Auto-Weekend-Campaign-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Auto-Weekend-Campaign-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Auto-Weekend-Campaign-Since-Launch-11-21-26.html",
+      "destination": "/Kiefer-Colbourne-Auto-Weekend-Campaign-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Campaign-Overview-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Campaign-Overview-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Campaign-Overview-Since-Launch-11-21-26.html",
+      "destination": "/Kiefer-Colbourne-Campaign-Overview-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Home-Campaign-Performance-Since-Launch-11-21-26",
+      "destination": "/Kiefer-Colbourne-Home-Campaign-Performance-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Home-Campaign-Performance-Since-Launch-11-21-26.html",
+      "destination": "/Kiefer-Colbourne-Home-Campaign-Performance-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Inbound-Call-Review-11-21-26",
+      "destination": "/Kiefer-Colbourne-Inbound-Call-Review-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Inbound-Call-Review-11-21-26.html",
+      "destination": "/Kiefer-Colbourne-Inbound-Call-Review-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Monthly-Sales-by-Source-11-21-26",
+      "destination": "/Kiefer-Colbourne-Monthly-Sales-by-Source-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Monthly-Sales-by-Source-11-21-26.html",
+      "destination": "/Kiefer-Colbourne-Monthly-Sales-by-Source-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Most-Valuable-Prospect-11-21-26",
+      "destination": "/Kiefer-Colbourne-Most-Valuable-Prospect-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Most-Valuable-Prospect-11-21-26.html",
+      "destination": "/Kiefer-Colbourne-Most-Valuable-Prospect-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Producer-Pipeline-11-21-26",
+      "destination": "/Kiefer-Colbourne-Producer-Pipeline-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Producer-Pipeline-11-21-26.html",
+      "destination": "/Kiefer-Colbourne-Producer-Pipeline-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Quote-Bind-Mix-11-21-26.csv",
+      "destination": "/Kiefer-Colbourne-Quote-Bind-Mix-12-10-26.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Source-ZIP-Sales-11-21-26",
+      "destination": "/Kiefer-Colbourne-Source-ZIP-Sales-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-Source-ZIP-Sales-11-21-26.html",
+      "destination": "/Kiefer-Colbourne-Source-ZIP-Sales-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Kiefer-Colbourne-ZIP-Sales-11-21-26.csv",
+      "destination": "/Kiefer-Colbourne-ZIP-Sales-12-10-26.csv",
       "permanent": false
     }
   ],
